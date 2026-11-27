@@ -1,5 +1,4 @@
 import PageHeader from "@/components/PageHeader";
-import StatementBanner from "@/components/StatementBanner";
 import ResearchAreas from "@/components/ResearchAreas";
 import ResearchOutcomes from "@/components/ResearchOutcomes";
 import PhotovoltaicsLocalService, { PHOTOVOLTAICS_FAQ } from "@/components/PhotovoltaicsLocalService/PhotovoltaicsLocalService";
@@ -43,11 +42,6 @@ export default function PhotovoltaicsPage() {
         subtitle="dla domu i firmy"
         description="Dobór, montaż, uruchomienie i serwis instalacji fotowoltaicznych oraz magazynów energii. Firma ALFA działa z Cekowa i obsługuje Kalisz oraz region."
         icon="SunIcon"
-      />
-
-      <StatementBanner
-        showContent={false}
-        src="/images/research/banner.webp"
       />
 
       <PhotovoltaicsLocalService />

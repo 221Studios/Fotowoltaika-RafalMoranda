@@ -22,12 +22,8 @@ import {
 gsap.registerPlugin(useGSAP, SplitText);
 
 const NAV_LINKS = [
-  { href: "/kalisz", label: "Kalisz (w trakcie tworzenia)", disabled: true },
-  {
-    href: "/fotowoltaika",
-    label: "Fotowoltaika (w trakcie tworzenia)",
-    disabled: true,
-  },
+  { href: "/kalisz", label: "Kalisz" },
+  { href: "/fotowoltaika", label: "Fotowoltaika" },
   { href: "/realizacje", label: "Realizacje" },
   { href: "/cctv", label: "CCTV" },
   { href: "/elektryka", label: "Elektryka" },
