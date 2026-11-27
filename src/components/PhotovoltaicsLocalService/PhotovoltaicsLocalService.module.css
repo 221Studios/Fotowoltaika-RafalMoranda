@@ -96,6 +96,125 @@
   gap: 1.25rem;
 }
 
+.faqSection {
+  position: relative;
+  background: var(--base-200);
+  color: var(--text-warm-gray);
+}
+
+.faqInner {
+  display: grid;
+  grid-template-columns: minmax(30rem, 1.2fr) minmax(0, 0.8fr);
+  align-items: start;
+  gap: 4rem clamp(4rem, 8vw, 9rem);
+  padding-block: 7rem 6rem;
+}
+
+.faqHeading {
+  position: sticky;
+  top: 8rem;
+  grid-column: 2;
+  grid-row: 1;
+}
+
+.faqHeading h2 {
+  margin-top: 1rem;
+  font-size: clamp(2.4rem, 4vw, 4.5rem);
+  line-height: 1;
+}
+
+.faqList {
+  grid-column: 1;
+  grid-row: 1;
+  border-top: 1px solid rgb(243 241 237 / 18%);
+}
+
+.faqIndex {
+  color: var(--brand-red);
+}
+
+.faqItem {
+  border-bottom: 1px solid rgb(243 241 237 / 18%);
+}
+
+.faqItem summary {
+  display: grid;
+  grid-template-columns: 3rem 1fr 2rem;
+  align-items: center;
+  gap: 1rem;
+  min-height: 6rem;
+  padding-block: 1.25rem;
+  cursor: pointer;
+  list-style: none;
+}
+
+.faqItem summary::-webkit-details-marker {
+  display: none;
+}
+
+.question {
+  font-size: clamp(1.2rem, 1.65vw, 1.65rem);
+  font-weight: 500;
+  line-height: 1.2;
+}
+
+.plus {
+  position: relative;
+  width: 1.1rem;
+  height: 1.1rem;
+  justify-self: end;
+}
+
+.plus::before,
+.plus::after {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 100%;
+  height: 2px;
+  background: var(--brand-red);
+  content: "";
+  transform: translate(-50%, -50%);
+  transition: transform 0.25s ease;
+}
+
+.plus::after {
+  transform: translate(-50%, -50%) rotate(90deg);
+}
+
+.faqItem[open] .plus::after {
+  transform: translate(-50%, -50%) rotate(0deg);
+}
+
+.answer {
+  max-width: 52rem;
+  padding: 0 3rem 1.75rem 4rem;
+  color: rgb(243 241 237 / 76%);
+  font-size: 1rem;
+  line-height: 1.65;
+}
+
+.afterFaq {
+  margin-top: clamp(3rem, 7vw, 6rem);
+}
+
+@media (max-width: 1100px) {
+  .faqInner {
+    grid-template-columns: 1fr;
+  }
+
+  .faqHeading,
+  .faqList {
+    grid-column: auto;
+    grid-row: auto;
+  }
+
+  .faqHeading {
+    position: relative;
+    top: auto;
+  }
+}
+
 @media (max-width: 768px) {
   .header,
   .installations {
@@ -119,5 +238,26 @@
 
   .detail {
     min-height: 0;
+  }
+
+  .faqInner {
+    gap: 3rem;
+    padding-block: 5rem 4rem;
+  }
+
+  .faqItem summary {
+    grid-template-columns: 2rem 1fr 1.5rem;
+  }
+
+  .answer {
+    padding-left: 3rem;
+    padding-right: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .plus::before,
+  .plus::after {
+    transition: none;
   }
 }

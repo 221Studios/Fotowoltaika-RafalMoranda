@@ -1,5 +1,6 @@
 import Link from "next/link";
 import ResearchAreas from "@/components/ResearchAreas/ResearchAreas";
+import SectionHeader from "@/components/SectionHeader";
 import styles from "./PhotovoltaicsLocalService.module.css";
 
 export const PHOTOVOLTAICS_FAQ = [
@@ -128,24 +129,41 @@ export default function PhotovoltaicsLocalService() {
         <ResearchAreas />
       </div>
 
-      <div className={`container ${styles.inner}`}>
-        <div className={styles.installations} aria-labelledby="pv-faq-title">
-          <div className={styles.installationsHeader}>
-            <p className={`mono ${styles.eyebrow}`}>Przed decyzją</p>
-            <h3 id="pv-faq-title">Pytania o fotowoltaikę i magazyny energii</h3>
-            <p>Praktyczne ustalenia dotyczące oferty, rozbudowy i odbioru.</p>
-            <Link href="/kontakt/faq">Ceny, dotacje i formalności - przejdź do FAQ →</Link>
+      <section
+        id="faq-fotowoltaika"
+        className={styles.faqSection}
+        aria-labelledby="pv-faq-title"
+      >
+        <SectionHeader
+          bullet
+          left="Najczęstsze pytania"
+          right="Fotowoltaika"
+        />
+
+        <div className={`container ${styles.faqInner}`}>
+          <div className={styles.faqHeading}>
+            <p className={`mono ${styles.eyebrow}`}>Przed wyborem instalacji</p>
+            <h2 id="pv-faq-title">Pytania o fotowoltaikę i magazyny energii</h2>
           </div>
-          <div>
-            {PHOTOVOLTAICS_FAQ.map(({ question, answer }) => (
-              <details key={question}>
-                <summary>{question}</summary>
-                <p>{answer}</p>
+
+          <div className={styles.faqList}>
+            {PHOTOVOLTAICS_FAQ.map(({ question, answer }, index) => (
+              <details key={question} className={styles.faqItem}>
+                <summary>
+                  <span className={`mono ${styles.faqIndex}`}>
+                    {String(index + 1).padStart(2, "0")}
+                  </span>
+                  <span className={styles.question}>{question}</span>
+                  <span className={styles.plus} aria-hidden="true" />
+                </summary>
+                <p className={styles.answer}>{answer}</p>
               </details>
             ))}
           </div>
         </div>
+      </section>
 
+      <div className={`container ${styles.inner} ${styles.afterFaq}`}>
         <div className={styles.installations}>
           <div className={styles.installationsHeader}>
             <p className={`mono ${styles.eyebrow}`}>Bezpłatna wycena</p>

@@ -181,9 +181,10 @@ p.mono.lg {
 }
 
 .pv-guidance > h2 {
-  max-width: 1050px;
+  max-width: none;
   margin-bottom: 1.5rem;
   font-size: clamp(2.25rem, 5vw, 4.75rem);
+  text-align: center;
 }
 
 .pv-guidance > p:not(.mono) {
@@ -236,12 +237,24 @@ p.mono.lg {
 }
 
 .pv-guidance-note {
+  width: 100%;
   margin-top: 1.5rem;
   opacity: 0.75;
+  white-space: nowrap;
+}
+
+.pv-guidance > p.pv-guidance-note {
+  max-width: none;
 }
 
 @media (max-width: 900px) {
   .pv-guidance-grid {
     grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 1000px) {
+  .pv-guidance-note {
+    white-space: normal;
   }
 }

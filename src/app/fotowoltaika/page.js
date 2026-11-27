@@ -48,7 +48,7 @@ export default function PhotovoltaicsPage() {
 
       <section className="container pv-guidance" id="dotacje-przylaczenia" aria-labelledby="pv-guidance-title">
         <p className="mono">Praktyczny przewodnik · aktualizacja 2 listopada 2026</p>
-        <h2 id="pv-guidance-title">Dotacje i zgłoszenie instalacji - od czego zacząć?</h2>
+        <h2 id="pv-guidance-title">Dotacje i zgłoszenia instalacji</h2>
         <p>
           Dostępność wsparcia zależy od rodzaju urządzeń, dat inwestycji i
           warunków naboru. Przed zakupem sprawdź aktualny regulamin oraz
