@@ -1,16 +1,6 @@
 import Link from "next/link";
-import InstallationCard from "@/components/InstallationCard/InstallationCard";
 import ResearchAreas from "@/components/ResearchAreas/ResearchAreas";
 import styles from "./PhotovoltaicsLocalService.module.css";
-import { INSTALLATIONS } from "@/data/installations";
-
-const RECENT_INSTALLATIONS = [...INSTALLATIONS]
-  .sort((a, b) =>
-    (b.completedAt ?? b.publishedAt).localeCompare(
-      a.completedAt ?? a.publishedAt,
-    ),
-  )
-  .slice(0, 3);
 
 export const PHOTOVOLTAICS_FAQ = [
   {
@@ -139,28 +129,6 @@ export default function PhotovoltaicsLocalService() {
       </div>
 
       <div className={`container ${styles.inner}`}>
-
-        <div className={styles.recentInstallations}>
-          <div className={styles.installationsHeader}>
-            <p className={`mono ${styles.eyebrow}`}>Realizacje ALFA</p>
-            <h3>Zobacz wykonane instalacje fotowoltaiczne</h3>
-            <p>
-              Zdjęcia i zestawienia wyposażenia pomogą Ci porównać różne
-              rozwiązania. Urządzenia dla Twojego budynku dobieramy indywidualnie.
-            </p>
-            <Link href="/realizacje">Zobacz wszystkie realizacje →</Link>
-          </div>
-          <div className={styles.installationCards}>
-            {RECENT_INSTALLATIONS.map((installation) => (
-              <InstallationCard
-                installation={installation}
-                key={installation.slug}
-                showDescription
-              />
-            ))}
-          </div>
-        </div>
-
         <div className={styles.installations} aria-labelledby="pv-faq-title">
           <div className={styles.installationsHeader}>
             <p className={`mono ${styles.eyebrow}`}>Przed decyzją</p>

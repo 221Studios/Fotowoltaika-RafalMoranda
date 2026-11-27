@@ -90,36 +90,15 @@
   border-top: 1px solid var(--base-200);
 }
 
-.recentInstallations {
-  display: flex;
-  flex-direction: column;
-  gap: 2rem;
-  padding-top: 2rem;
-  border-top: 1px solid var(--base-200);
-}
-
 .installationsHeader {
   display: flex;
   flex-direction: column;
   gap: 1.25rem;
 }
 
-.installationCards {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 1.5rem;
-}
-
-@media (max-width: 1000px) {
-  .installationCards {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-}
-
 @media (max-width: 768px) {
   .header,
-  .installations,
-  .installationCards {
+  .installations {
     grid-template-columns: 1fr;
   }
 
@@ -140,9 +119,5 @@
 
   .detail {
     min-height: 0;
-  }
-
-  .installationCards {
-    grid-template-columns: 1fr;
   }
 }

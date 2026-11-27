@@ -111,18 +111,6 @@
   background: var(--base-100);
 }
 
-.projectInfoWithDescription {
-  display: grid;
-  grid-template-columns: auto minmax(0, 1fr);
-}
-
-.projectDescription {
-  grid-column: 1 / -1;
-  color: rgb(243 241 237 / 78%);
-  font-size: 1rem;
-  line-height: 1.5;
-}
-
 .projectDate {
   color: rgb(243 241 237 / 68%);
   font-family: var(--font-google-sans-flex), Arial, Helvetica, sans-serif;
@@ -174,14 +162,6 @@
     flex-direction: column;
     padding: 1rem;
     border-radius: 0 0 1rem 1rem;
-  }
-
-  .projectInfoWithDescription {
-    grid-template-columns: 1fr;
-  }
-
-  .projectDescription {
-    grid-column: auto;
   }
 
   .projectSpecs {
