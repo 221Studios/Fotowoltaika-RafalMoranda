@@ -12,8 +12,11 @@
 
 .header {
   display: grid;
-  grid-template-columns: 1fr 1fr;
-  align-items: end;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  grid-template-areas:
+    "eyebrow eyebrow"
+    "title intro";
+  align-items: start;
   gap: 1.5rem 4rem;
 }
 
@@ -23,11 +26,18 @@
   text-transform: uppercase;
 }
 
+.eyebrow {
+  grid-area: eyebrow;
+}
+
 .header h2 {
+  grid-area: title;
   max-width: 13ch;
+  font-size: clamp(2.5rem, 4.5vw, 5rem);
 }
 
 .intro {
+  grid-area: intro;
   max-width: 39rem;
   font-size: clamp(1.125rem, 1.6vw, 1.4rem);
   line-height: 1.5;
@@ -104,6 +114,13 @@
   .header,
   .installations {
     grid-template-columns: 1fr;
+  }
+
+  .header {
+    grid-template-areas:
+      "eyebrow"
+      "title"
+      "intro";
   }
 
   .header h2 {
