@@ -129,41 +129,7 @@ export default function PhotovoltaicsLocalService() {
         <ResearchAreas />
       </div>
 
-      <section
-        id="faq-fotowoltaika"
-        className={styles.faqSection}
-        aria-labelledby="pv-faq-title"
-      >
-        <SectionHeader
-          bullet
-          left="Najczęstsze pytania"
-          right="Fotowoltaika"
-        />
-
-        <div className={`container ${styles.faqInner}`}>
-          <div className={styles.faqHeading}>
-            <p className={`mono ${styles.eyebrow}`}>Przed wyborem instalacji</p>
-            <h2 id="pv-faq-title">Pytania o fotowoltaikę i magazyny energii</h2>
-          </div>
-
-          <div className={styles.faqList}>
-            {PHOTOVOLTAICS_FAQ.map(({ question, answer }, index) => (
-              <details key={question} className={styles.faqItem}>
-                <summary>
-                  <span className={`mono ${styles.faqIndex}`}>
-                    {String(index + 1).padStart(2, "0")}
-                  </span>
-                  <span className={styles.question}>{question}</span>
-                  <span className={styles.plus} aria-hidden="true" />
-                </summary>
-                <p className={styles.answer}>{answer}</p>
-              </details>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      <div className={`container ${styles.inner} ${styles.afterFaq}`}>
+      <div className={`container ${styles.inner} ${styles.afterResearch}`}>
         <div className={styles.installations}>
           <div className={styles.installationsHeader}>
             <p className={`mono ${styles.eyebrow}`}>Bezpłatna wycena</p>
@@ -182,6 +148,40 @@ export default function PhotovoltaicsLocalService() {
             </p>
             <p><Link href="/kalisz">Sprawdź obsługę Kalisza i okolic →</Link></p>
           </div>
+        </div>
+      </div>
+    </section>
+  );
+}
+
+export function PhotovoltaicsFaqSection() {
+  return (
+    <section
+      id="faq-fotowoltaika"
+      className={styles.faqSection}
+      aria-labelledby="pv-faq-title"
+    >
+      <SectionHeader bullet left="Najczęstsze pytania" right="Fotowoltaika" />
+
+      <div className={`container ${styles.faqInner}`}>
+        <div className={styles.faqHeading}>
+          <p className={`mono ${styles.eyebrow}`}>Przed wyborem instalacji</p>
+          <h2 id="pv-faq-title">Pytania o fotowoltaikę i magazyny energii</h2>
+        </div>
+
+        <div className={styles.faqList}>
+          {PHOTOVOLTAICS_FAQ.map(({ question, answer }, index) => (
+            <details key={question} className={styles.faqItem}>
+              <summary>
+                <span className={`mono ${styles.faqIndex}`}>
+                  {String(index + 1).padStart(2, "0")}
+                </span>
+                <span className={styles.question}>{question}</span>
+                <span className={styles.plus} aria-hidden="true" />
+              </summary>
+              <p className={styles.answer}>{answer}</p>
+            </details>
+          ))}
         </div>
       </div>
     </section>
