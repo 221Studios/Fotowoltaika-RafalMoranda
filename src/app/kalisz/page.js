@@ -299,22 +299,24 @@ export default function KaliszPage() {
 
       <section className={styles.finalCta}>
         <div className={`container ${styles.finalCtaContent}`}>
-          <Copy variant="flicker">
-            <p className={`mono ${styles.eyebrow}`}>Kalisz i okolice</p>
-          </Copy>
+          <div className={styles.finalCtaCopy}>
+            <Copy variant="flicker">
+              <p className={`mono ${styles.eyebrow}`}>Kalisz i okolice</p>
+            </Copy>
+            <Copy>
+              <h2>Porozmawiajmy o fotowoltaice dla Twojego domu lub firmy.</h2>
+            </Copy>
+            <Copy>
+              <p>
+                Napisz, gdzie planujesz montaż i ile prądu zużywa budynek. Jeśli
+                interesuje Cię magazyn energii, pompa ciepła albo rozbudowa
+                istniejącej instalacji, dodaj tę informację w wiadomości.
+                Konsultacja, oględziny i wycena są bezpłatne.
+              </p>
+            </Copy>
+          </div>
           <Copy>
-            <h2>Porozmawiajmy o fotowoltaice dla Twojego domu lub firmy.</h2>
-          </Copy>
-          <Copy>
-            <p>
-              Napisz, gdzie planujesz montaż i ile prądu zużywa budynek. Jeśli
-              interesuje Cię magazyn energii, pompa ciepła albo rozbudowa
-              istniejącej instalacji, dodaj tę informację w wiadomości.
-              Konsultacja, oględziny i wycena są bezpłatne.
-            </p>
-          </Copy>
-          <Copy>
-            <div className={styles.actions}>
+            <div className={styles.finalCtaActions}>
               <Link className={styles.primaryAction} href="/kontakt">
                 Umów bezpłatną konsultację
               </Link>
