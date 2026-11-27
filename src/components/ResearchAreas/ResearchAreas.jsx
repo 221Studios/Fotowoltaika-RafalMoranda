@@ -54,6 +54,8 @@ export default function ResearchAreas() {
 
   useGSAP(
     () => {
+      if (window.matchMedia("(max-width: 1000px)").matches) return;
+
       const cards = gsap.utils.toArray(
         container.current.querySelectorAll(`.${styles.area}`),
       );

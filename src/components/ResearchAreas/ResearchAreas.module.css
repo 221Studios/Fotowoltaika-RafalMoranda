@@ -79,14 +79,39 @@
 }
 
 @media (max-width: 1000px) {
+  .researchAreas {
+    overflow: hidden;
+  }
+
+  .bg {
+    position: absolute;
+    inset: 0;
+    height: 100%;
+  }
+
+  .stack {
+    margin-top: 0;
+  }
+
   .area {
-    padding: 1.5rem;
+    height: auto;
+    padding: 0.75rem;
   }
 
   .panel {
     grid-template-columns: 1fr;
-    gap: 2rem;
+    gap: 1.25rem;
+    height: auto;
     padding: 1.5rem;
+  }
+
+  .main {
+    justify-content: flex-start;
+    gap: 1.25rem;
+  }
+
+  .main p {
+    max-width: none;
   }
 
   .title {
@@ -95,16 +120,19 @@
   }
 
   .side {
-    align-items: flex-start;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
     padding-left: 0;
     border-left: none;
     border-top: 1px dashed var(--base-200);
-    padding-top: 1.5rem;
-    text-align: left;
+    padding-top: 1rem;
+    text-align: right;
   }
 
   .icon :global(svg) {
-    width: 96px;
-    height: 96px;
+    width: 64px;
+    height: 64px;
   }
 }

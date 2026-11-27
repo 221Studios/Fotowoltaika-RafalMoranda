@@ -266,7 +266,8 @@
   }
 
   .pageHeader.photovoltaics {
-    height: max(75svh, 44rem);
+    height: max(62svh, 34rem);
+    min-height: 34rem;
   }
 
   .pageHeader.cctv {
