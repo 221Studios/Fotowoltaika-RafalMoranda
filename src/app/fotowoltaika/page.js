@@ -1,5 +1,4 @@
 import PageHeader from "@/components/PageHeader";
-import ResearchOutcomes from "@/components/ResearchOutcomes";
 import PhotovoltaicsLocalService, {
   PHOTOVOLTAICS_FAQ,
   PhotovoltaicsFaqSection,
@@ -109,7 +108,6 @@ export default function PhotovoltaicsPage() {
       </section>
 
       <PhotovoltaicsQuoteSection />
-      <ResearchOutcomes />
       <PhotovoltaicsFaqSection />
 
     </>

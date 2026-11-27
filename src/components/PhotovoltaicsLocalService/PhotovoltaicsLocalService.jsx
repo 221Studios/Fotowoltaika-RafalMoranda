@@ -5,24 +5,9 @@ import styles from "./PhotovoltaicsLocalService.module.css";
 
 export const PHOTOVOLTAICS_FAQ = [
   {
-    question: "Co powinno znaleźć się w ofercie fotowoltaiki?",
-    answer:
-      "Porównuj oferty obejmujące ten sam zakres: modele i liczbę modułów, moc PV, falownik, konstrukcję, zabezpieczenia, montaż oraz uruchomienie. Sprawdź również, jakie prace elektryczne, dokumentacja i warunki gwarancji obejmuje cena. Dzięki temu wiesz, za jakie urządzenia i prace płacisz.",
-  },
-  {
     question: "Mam już fotowoltaikę - co przygotować przed rozbudową?",
     answer:
       "Przygotuj model falownika, obecną moc i liczbę modułów, dokumentację instalacji, jeśli ją masz, oraz informację o zużyciu energii. Ważne są też wolne miejsce na dachu lub gruncie i powód rozbudowy, np. dodatkowe urządzenia albo zakup magazynu. Pozwala to ocenić, które elementy można zachować, a które wymagają zmiany.",
-  },
-  {
-    question: "Czy do istniejącej fotowoltaiki można dołożyć magazyn energii?",
-    answer:
-      "Możliwość rozbudowy zależy od modelu falownika i pozostałych elementów instalacji. Przed doborem magazynu potrzebne są informacje o urządzeniach, zużyciu energii i sposobie pracy systemu. Sam fakt posiadania fotowoltaiki nie potwierdza zgodności z dowolnym magazynem.",
-  },
-  {
-    question: "Czy instalację można zaplanować pod późniejszy magazyn?",
-    answer:
-      "Taką potrzebę warto zgłosić już przy doborze falownika i miejsca na urządzenia. Przyszła rozbudowa zależy od zgodności konkretnych modeli, możliwości instalacji elektrycznej i dostępności komponentów. Osobno określamy, czy chodzi o większe wykorzystanie własnej energii, czy także o zasilanie wybranych obwodów podczas awarii sieci.",
   },
   {
     question: "Ile trwa montaż i kiedy może się rozpocząć?",
@@ -30,9 +15,9 @@ export const PHOTOVOLTAICS_FAQ = [
       "Orientacyjny czas montażu standardowej instalacji domowej to 1-2 dni robocze. Nie jest to termin od pierwszego kontaktu do uruchomienia całego procesu: osobno ustalamy oględziny, przygotowanie oferty, dostępność urządzeń i rozpoczęcie prac. Magazyn, trudniejszy dach lub dodatkowe prace elektryczne mogą wydłużyć montaż.",
   },
   {
-    question: "Co ustalić przy odbiorze instalacji?",
+    question: "Co trzeba ustalić, jeśli instalacja ma działać podczas awarii sieci?",
     answer:
-      "Ustal, jakie dokumenty otrzymujesz, jak sprawdzić pracę falownika i gdzie zgłosić usterkę. Jeśli zestaw ma monitoring w aplikacji, ważne są dostęp właściciela i wyjaśnienie podstawowych odczytów. Przy magazynie warto omówić tryb pracy, a przy zasilaniu awaryjnym - które obwody będą zasilane i jakie są ograniczenia zestawu.",
+      "Wskaż urządzenia lub obwody, które mają pozostać zasilane. Przygotujemy konfigurację do ich mocy i oczekiwanego czasu pracy oraz wyjaśnimy ograniczenia zestawu. Sam magazyn energii nie zapewnia zasilania awaryjnego.",
   },
 ];
 
@@ -44,11 +29,8 @@ export default function PhotovoltaicsLocalService() {
           <p className={`mono ${styles.eyebrow}`}>ALFA Rafał Morańda · Fotowoltaika</p>
           <h2 id="local-pv-title">Instalacja fotowoltaiczna dobrana do Twojego zużycia energii</h2>
           <p className={styles.intro}>
-            Fotowoltaika powinna odpowiadać temu, jak korzystasz z prądu.
-            ALFA dobiera, montuje i serwisuje instalacje dla domów i firm.
-            Projekt opieramy na zużyciu energii, warunkach montażu i planach
-            rozbudowy. Na tej podstawie ustalamy zakres prac i przygotowujemy
-            wycenę instalacji PV.
+            Zobacz, które decyzje wpływają na projekt, montaż i późniejszą
+            obsługę instalacji.
           </p>
         </header>
 
@@ -143,16 +125,15 @@ export function PhotovoltaicsQuoteSection() {
 
         <div className={styles.quoteContent}>
           <p className={styles.quoteIntro}>
-            Dopasujemy moc instalacji, falownik i magazyn energii do zużycia
-            prądu oraz warunków montażu. Otrzymasz zakres prac i bezpłatną
-            wycenę.
+            Na podstawie tych informacji przygotujemy zakres prac i bezpłatną
+            wycenę dla Twojego budynku.
           </p>
 
           <p className={styles.quoteFactsLabel}>Przygotuj, jeśli możesz:</p>
           <ul className={styles.quoteFacts}>
-            <li>Roczne zużycie energii, np. z rachunku</li>
-            <li>Rodzaj budynku i dostępne miejsce</li>
-            <li>Nowa instalacja czy rozbudowa</li>
+            <li>Rachunek za prąd z rocznym zużyciem</li>
+            <li>Zdjęcie dachu lub miejsca planowanego montażu</li>
+            <li>Przy rozbudowie: model falownika i zdjęcie obecnej instalacji</li>
           </ul>
 
           <div className={styles.quoteActions}>

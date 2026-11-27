@@ -23,28 +23,28 @@ const CARDS = [
     title: "Panele fotowoltaiczne",
     label: "Moduły",
     description:
-      "Moc pojedynczego modułu to jeden z elementów doboru. Liczą się również liczba paneli, dostępne miejsce i zacienienie. W realizacjach ALFA zobaczysz moduły JA Solar o różnych mocach i układach montażu.",
+      "W instalacjach ALFA stosujemy moduły JA Solar o różnych mocach.",
     Icon: SunIcon,
   },
   {
     title: "Falowniki i monitoring",
     label: "Sterowanie",
     description:
-      "Falownik dobieramy do układu modułów i planowanych funkcji instalacji. W realizacjach wykorzystano m.in. Huawei SUN2000. Przy wyborze uwzględniamy monitoring pracy i możliwość późniejszej rozbudowy.",
+      "Wybrane realizacje ALFA wykorzystują falowniki Huawei SUN2000.",
     Icon: BoltIcon,
   },
   {
     title: "Magazyny energii",
     label: "Autokonsumpcja",
     description:
-      "W realizacjach ALFA znajdują się zestawy z Huawei LUNA2000. Pojemność magazynu i zgodność z falownikiem dobieramy do konkretnego systemu. Większe wykorzystanie własnej energii i zasilanie awaryjne to różne funkcje, które trzeba osobno zaplanować.",
+      "W części instalacji ALFA pracują magazyny energii Huawei LUNA2000.",
     Icon: HomeIcon,
   },
   {
     title: "Konstrukcje montażowe",
     label: "Montaż",
     description:
-      "Mocowania dopasowujemy do pokrycia i konstrukcji dachu albo montażu na gruncie. Sposób prowadzenia przewodów i rozmieszczenie urządzeń ustalamy razem z układem modułów. W ofercie wykorzystujemy m.in. rozwiązania BAKS.",
+      "W wybranych projektach stosujemy systemy mocowań BAKS.",
     Icon: CheckIcon,
   },
 ];
