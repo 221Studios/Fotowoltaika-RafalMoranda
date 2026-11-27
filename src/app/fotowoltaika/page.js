@@ -52,11 +52,6 @@ export default function PhotovoltaicsPage() {
       <section className="container pv-guidance" id="dotacje-przylaczenia" aria-labelledby="pv-guidance-title">
         <p className="mono">Praktyczny przewodnik · aktualizacja 2 listopada 2026</p>
         <h2 id="pv-guidance-title">Dotacje i zgłoszenia instalacji</h2>
-        <p>
-          Dostępność wsparcia zależy od rodzaju urządzeń, dat inwestycji i
-          warunków naboru. Przed zakupem sprawdź aktualny regulamin oraz
-          kwalifikowalność kosztów w instytucji prowadzącej program.
-        </p>
         <div className="pv-guidance-grid">
           <article>
             <h3>Przydomowe Magazyny Energii 2</h3>
@@ -102,8 +97,10 @@ export default function PhotovoltaicsPage() {
           </article>
         </div>
         <p className="pv-guidance-note">
-          Informacje mają charakter orientacyjny. Ostateczne warunki potwierdza
-          instytucja prowadząca program lub operator właściwy dla punktu poboru.
+          Dostępność wsparcia zależy od rodzaju urządzeń, daty inwestycji i
+          warunków naboru. Przed zakupem sprawdź aktualny regulamin oraz
+          kwalifikowalność kosztów. Informacje mają charakter orientacyjny;
+          ostateczne warunki potwierdza właściwa instytucja lub operator sieci.
         </p>
       </section>
 
