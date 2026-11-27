@@ -65,6 +65,7 @@ export default function PageHeader({
   backgroundImage,
   backgroundAlt = "",
   animateText = false,
+  animateHeading = true,
   compactMobile = false,
 }) {
   const sectionRef = useRef(null);
@@ -146,7 +147,7 @@ export default function PageHeader({
       ) : null}
       <div className={`container ${styles.container}`}>
         <div className={styles.inner}>
-          {backgroundImage ? (
+          {backgroundImage || !animateHeading ? (
             headingContent
           ) : (
             <Copy animateOnScroll={false} delay={HEADING_DELAY}>

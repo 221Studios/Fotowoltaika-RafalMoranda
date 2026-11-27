@@ -46,6 +46,7 @@ export default function PhotovoltaicsPage() {
         description="Projektujemy instalacje PV dla domów i firm. Dobieramy moduły, falownik i magazyn energii do zużycia oraz warunków budynku."
         icon="SunIcon"
         theme="photovoltaics"
+        animateHeading={false}
       />
 
       <PhotovoltaicsLocalService />
