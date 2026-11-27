@@ -2,7 +2,7 @@
 
 import styles from "./Menu.module.css";
 
-import { useRef, useState, useEffect, useLayoutEffect } from "react";
+import { useRef, useState, useEffect } from "react";
 import { usePathname } from "next/navigation";
 import Link from "next/link";
 import { FiArrowRight } from "react-icons/fi";
@@ -12,12 +12,6 @@ import { SplitText } from "gsap/SplitText";
 import { useLenis } from "lenis/react";
 
 import Logo from "@/components/Logo";
-
-import {
-  HOME_COPY_BASE_DELAY,
-  PRELOADER_COPY_BASE_DELAY,
-  shouldShowPreloader,
-} from "@/lib/preloader";
 
 gsap.registerPlugin(useGSAP, SplitText);
 
@@ -47,37 +41,7 @@ export default function Menu() {
   const isOpenRef = useRef(false);
   const pathname = usePathname();
   const lenis = useLenis();
-  const playIntro = pathname === "/" && shouldShowPreloader();
-  const introDelay = playIntro
-    ? PRELOADER_COPY_BASE_DELAY - HOME_COPY_BASE_DELAY + 0.75
-    : 0;
-
   isOpenRef.current = isOpen;
-
-  useLayoutEffect(() => {
-    const menu = menuRef.current;
-    if (!menu) return;
-
-    if (!playIntro) {
-      gsap.set(menu, { clearProps: "transform,translate,rotate,scale,transition" });
-      menu.removeAttribute("data-nav-intro");
-      return;
-    }
-
-    gsap.set(menu, { y: -250, transition: "none" });
-    menu.removeAttribute("data-nav-intro");
-    gsap.to(menu, {
-      y: 0,
-      duration: 0.75,
-      delay: introDelay,
-      ease: "power3.out",
-      onComplete: () => {
-        gsap.set(menu, {
-          clearProps: "transform,translate,rotate,scale,transition",
-        });
-      },
-    });
-  }, [playIntro, introDelay]);
 
   useGSAP(
     () => {
@@ -295,7 +259,6 @@ export default function Menu() {
       className={styles.menu}
       ref={menuRef}
       data-open={isOpen}
-      {...(playIntro ? { "data-nav-intro": "" } : {})}
     >
       <div className={styles.bar}>
         <div className={styles.brandGroup}>

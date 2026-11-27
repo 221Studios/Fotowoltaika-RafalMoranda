@@ -10,8 +10,6 @@ import { CustomEase } from "gsap/CustomEase";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { SplitText } from "gsap/SplitText";
 
-import { markPreloaderSeen, releasePreloaderVisit } from "@/lib/preloader";
-
 gsap.registerPlugin(ScrollTrigger, SplitText, CustomEase);
 
 if (typeof window !== "undefined") {
@@ -110,9 +108,6 @@ export default function TransitionProvider({ children }) {
     <TransitionRouter
       auto
       leave={(next, _from, to) => {
-        markPreloaderSeen();
-        releasePreloaderVisit();
-
         const overlay = overlayRef.current;
         const title = titleRef.current;
 

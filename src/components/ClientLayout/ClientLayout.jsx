@@ -6,11 +6,8 @@ import { useEffect, useLayoutEffect, useState } from "react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { ReactLenis, useLenis } from "lenis/react";
-import { usePathname } from "next/navigation";
 
 import TransitionProvider from "@/components/TransitionProvider";
-
-import { shouldShowPreloader } from "@/lib/preloader";
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -54,15 +51,11 @@ function LenisScrollTriggerBridge() {
 }
 
 function LenisGate() {
-  const pathname = usePathname();
   const lenis = useLenis();
 
   useLayoutEffect(() => {
-    if (!lenis) return;
-
-    lenis.stop();
-    if (pathname !== "/" || !shouldShowPreloader()) lenis.start();
-  }, [lenis, pathname]);
+    lenis?.start();
+  }, [lenis]);
 
   return null;
 }
