@@ -130,25 +130,42 @@ export default function PhotovoltaicsLocalService() {
       </div>
 
       <div className={`container ${styles.inner} ${styles.afterResearch}`}>
-        <div className={styles.installations}>
-          <div className={styles.installationsHeader}>
-            <p className={`mono ${styles.eyebrow}`}>Bezpłatna wycena</p>
-            <h3>Porozmawiajmy o Twojej instalacji</h3>
+        <section className={styles.quote} aria-labelledby="pv-quote-title">
+          <div className={styles.quoteLead}>
+            <p className={`mono ${styles.quoteEyebrow}`}>Bezpłatna wycena instalacji PV</p>
+            <h2 id="pv-quote-title">Sprawdź, jaka instalacja pasuje do Twojego budynku</h2>
           </div>
-          <div>
-            <p>
-              Podaj miejscowość, przybliżone roczne zużycie energii i informację,
-              czy planujesz nową instalację, czy rozbudowę. Jeśli nie masz jeszcze
-              wszystkich danych, zacznij od kontaktu - ustalimy, co będzie potrzebne.
+
+          <div className={styles.quoteContent}>
+            <p className={styles.quoteIntro}>
+              Dopasujemy moc instalacji, falownik i magazyn energii do zużycia
+              prądu oraz warunków montażu. Otrzymasz zakres prac i bezpłatną
+              wycenę.
             </p>
-            <p><Link href="/kontakt">Poproś o wycenę fotowoltaiki →</Link></p>
-            <p>
-              <a href="tel:+48600306425">+48 600 306 425</a>{" · "}
-              <a href="mailto:rafal@moranda.com.pl">rafal@moranda.com.pl</a>
+
+            <p className={styles.quoteFactsLabel}>Przygotuj, jeśli możesz:</p>
+            <ul className={styles.quoteFacts}>
+              <li>Roczne zużycie energii, np. z rachunku</li>
+              <li>Rodzaj budynku i dostępne miejsce</li>
+              <li>Nowa instalacja czy rozbudowa</li>
+            </ul>
+
+            <div className={styles.quoteActions}>
+              <Link className={styles.quoteButton} href="/kontakt">
+                Poproś o bezpłatną wycenę <span aria-hidden="true">↗</span>
+              </Link>
+              <a className={styles.quotePhone} href="tel:+48600306425">
+                <span className={styles.quotePhoneLabel}>Wolisz porozmawiać? Zadzwoń</span>
+                <span>+48 600 306 425</span>
+              </a>
+            </div>
+
+            <p className={styles.quoteNote}>
+              Nie masz wszystkich danych? Zacznij od tego, co już wiesz. Resztę
+              ustalimy w rozmowie.
             </p>
-            <p><Link href="/kalisz">Sprawdź obsługę Kalisza i okolic →</Link></p>
           </div>
-        </div>
+        </section>
       </div>
     </section>
   );
