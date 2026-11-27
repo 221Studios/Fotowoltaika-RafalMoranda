@@ -76,6 +76,44 @@
   filter: saturate(0.68) contrast(0.96) brightness(0.94);
 }
 
+.mapPrompt {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  padding: 1.5rem;
+  background:
+    radial-gradient(ellipse at 50% 42%, rgb(243 241 237 / 10%), transparent 65%),
+    var(--base-100);
+  text-align: center;
+}
+
+.mapPrompt p {
+  max-width: 20rem;
+  line-height: 1.45;
+}
+
+.mapButton {
+  min-height: 3rem;
+  padding: 0.8rem 1.1rem;
+  border: 1px solid var(--text-warm-gray);
+  border-radius: 999px;
+  background: transparent;
+  color: var(--text-warm-gray);
+  font: inherit;
+  cursor: pointer;
+}
+
+.mapButton:hover,
+.mapButton:focus-visible {
+  background: var(--brand-red);
+  border-color: var(--brand-red);
+  color: var(--base-100);
+}
+
 .cityButton:focus-visible {
   outline: 2px solid var(--brand-red);
   outline-offset: 4px;
