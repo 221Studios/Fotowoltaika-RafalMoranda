@@ -17,7 +17,12 @@ function projectTitle(installation) {
   return "Instalacja fotowoltaiczna";
 }
 
-export default function InstallationCard({ installation, id, showInfo = true }) {
+export default function InstallationCard({
+  installation,
+  id,
+  showInfo = true,
+  showDescription = false,
+}) {
   const image = installation.gallery[0] ?? { width: 1600, height: 1200 };
   const displayDate = installation.completedAt ?? installation.publishedAt;
   const formattedDate = new Intl.DateTimeFormat("pl-PL", {
@@ -54,13 +59,20 @@ export default function InstallationCard({ installation, id, showInfo = true }) 
         <span className={styles.projectLocation}>{installation.location}</span>
       </div>
       {showInfo ? (
-        <div className={styles.projectInfo}>
+        <div
+          className={`${styles.projectInfo}${showDescription && installation.shortDescription ? ` ${styles.projectInfoWithDescription}` : ""}`}
+        >
           <div className={styles.projectDate}>
             <p>{formattedDate}</p>
           </div>
           <div className={styles.projectSpecs}>
             <p>{installation.equipment.map(({ value }) => value).join(" · ")}</p>
           </div>
+          {showDescription && installation.shortDescription ? (
+            <p className={styles.projectDescription}>
+              {installation.shortDescription}
+            </p>
+          ) : null}
         </div>
       ) : null}
     </Link>

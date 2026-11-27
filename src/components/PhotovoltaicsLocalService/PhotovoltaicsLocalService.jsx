@@ -1,6 +1,15 @@
 import Link from "next/link";
+import InstallationCard from "@/components/InstallationCard/InstallationCard";
 import styles from "./PhotovoltaicsLocalService.module.css";
 import { INSTALLATIONS } from "@/data/installations";
+
+const RECENT_INSTALLATIONS = [...INSTALLATIONS]
+  .sort((a, b) =>
+    (b.completedAt ?? b.publishedAt).localeCompare(
+      a.completedAt ?? a.publishedAt,
+    ),
+  )
+  .slice(0, 3);
 
 export const PHOTOVOLTAICS_FAQ = [
   {
@@ -122,7 +131,7 @@ export default function PhotovoltaicsLocalService() {
           </article>
         </div>
 
-        <div className={styles.installations}>
+        <div className={styles.recentInstallations}>
           <div className={styles.installationsHeader}>
             <p className={`mono ${styles.eyebrow}`}>Realizacje ALFA</p>
             <h3>Zobacz wykonane instalacje fotowoltaiczne</h3>
@@ -132,16 +141,15 @@ export default function PhotovoltaicsLocalService() {
             </p>
             <Link href="/realizacje">Zobacz wszystkie realizacje →</Link>
           </div>
-          <ul className={styles.installationList}>
-            {INSTALLATIONS.slice(0, 6).map(({ slug, location, equipment }) => (
-              <li key={slug}>
-                <strong><Link href={`/realizacje/${slug}`}>{location}</Link></strong>
-                <span>
-                  {equipment.map(({ label, value }) => `${label}: ${value}`).join(" · ")}
-                </span>
-              </li>
+          <div className={styles.installationCards}>
+            {RECENT_INSTALLATIONS.map((installation) => (
+              <InstallationCard
+                installation={installation}
+                key={installation.slug}
+                showDescription
+              />
             ))}
-          </ul>
+          </div>
         </div>
 
         <div className={styles.installations} aria-labelledby="pv-faq-title">

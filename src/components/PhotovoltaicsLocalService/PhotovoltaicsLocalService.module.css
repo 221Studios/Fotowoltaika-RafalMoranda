@@ -86,33 +86,36 @@
   border-top: 1px solid var(--base-200);
 }
 
+.recentInstallations {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  padding-top: 2rem;
+  border-top: 1px solid var(--base-200);
+}
+
 .installationsHeader {
   display: flex;
   flex-direction: column;
   gap: 1.25rem;
 }
 
-.installationList {
-  list-style: none;
-  border-top: 1px solid var(--base-200);
-}
-
-.installationList li {
+.installationCards {
   display: grid;
-  grid-template-columns: minmax(10rem, 0.55fr) 1fr;
-  gap: 1.25rem;
-  padding-block: 1.25rem;
-  border-bottom: 1px solid var(--base-200);
-  line-height: 1.45;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.5rem;
 }
 
-.installationList strong {
-  font-weight: 600;
+@media (max-width: 1000px) {
+  .installationCards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
 }
 
 @media (max-width: 768px) {
   .header,
-  .installations {
+  .installations,
+  .installationCards {
     grid-template-columns: 1fr;
   }
 
@@ -135,8 +138,7 @@
     min-height: 0;
   }
 
-  .installationList li {
+  .installationCards {
     grid-template-columns: 1fr;
-    gap: 0.5rem;
   }
 }

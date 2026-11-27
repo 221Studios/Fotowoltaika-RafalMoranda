@@ -7,6 +7,7 @@ export const INSTALLATIONS = [
     "publishedAt": "2024-09-19",
     "completedAt": "2024-09-10",
     "summary": "Stary Nakwasin, Panele JaSolar 550Wp oraz falownik i Huawei SUN 2000 10KTL M1 wraz z magazynem energii LUNA 2000 10kWh",
+    "shortDescription": "Moduły JaSolar 550 Wp, falownik Huawei SUN 2000 10KTL M1 i magazyn energii LUNA 2000 o pojemności 10 kWh.",
     "sourceUrl": "https://www.moranda.com.pl/stary-nakwasin-panele-jasolar-550wp-oraz-falownik-i-huawei-sun-2000-10ktl-m1-wraz-z-magazynem-energii-luna-2000-10kwh/",
     "image": "/images/realizacje/stary-nakwasin-panele-jasolar-550wp-oraz-falownik-i-huawei-sun-2000-10ktl-m1-wraz-z-magazynem-energii-luna-2000-10kwh/01.webp",
     "gallery": [
@@ -84,6 +85,7 @@ export const INSTALLATIONS = [
     "publishedAt": "2024-09-19",
     "completedAt": "2024-08-19",
     "summary": "Przespolew Kościelny, Panele JaSolar 500Wp oraz falownik Huawei SUN 2000 8KTL M1 wraz z magazynem energii LUNA 2000 5kWh",
+    "shortDescription": "Moduły JaSolar 500 Wp współpracują z falownikiem Huawei SUN 2000 8KTL M1 i magazynem LUNA 2000 o pojemności 5 kWh.",
     "sourceUrl": "https://www.moranda.com.pl/przespolew-koscielny-panele-jasolar-500wp-oraz-falownik-huawei-sun-2000-8ktl-m1-wraz-z-magazynem-energii-luna-2000-5kwh/",
     "image": "/images/realizacje/przespolew-koscielny-panele-jasolar-500wp-oraz-falownik-huawei-sun-2000-8ktl-m1-wraz-z-magazynem-energii-luna-2000-5kwh/01.webp",
     "gallery": [
@@ -126,6 +128,7 @@ export const INSTALLATIONS = [
     "publishedAt": "2024-09-19",
     "completedAt": "2024-07-25",
     "summary": "Prażuchy Nowe, Panele JaSolar 410Wp oraz falownik Huawei SUN 2000 5KTL M1",
+    "shortDescription": "Instalacja obejmuje moduły JaSolar 410 Wp oraz falownik Huawei SUN 2000 5KTL M1.",
     "sourceUrl": "https://www.moranda.com.pl/prazuchy-nowe-panele-jasolar-410wp-oraz-falownik-huawei-sun-2000-5ktl-m1/",
     "image": "/images/realizacje/prazuchy-nowe-panele-jasolar-410wp-oraz-falownik-huawei-sun-2000-5ktl-m1/01.webp",
     "gallery": [
