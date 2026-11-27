@@ -55,11 +55,37 @@ export default function FocusAreas() {
   const [replayKey, setReplayKey] = useState(1);
 
   useEffect(() => {
-    const id = setInterval(() => {
-      setReplayKey((key) => key + 1);
-    }, ICON_LOOP_MS);
+    const root = rootRef.current;
+    if (!root) return;
 
-    return () => clearInterval(id);
+    let timer = null;
+    const startLoop = () => {
+      if (timer !== null) return;
+      timer = setInterval(() => {
+        setReplayKey((key) => key + 1);
+      }, ICON_LOOP_MS);
+    };
+    const stopLoop = () => {
+      if (timer === null) return;
+      clearInterval(timer);
+      timer = null;
+    };
+
+    if (typeof IntersectionObserver === "undefined") {
+      startLoop();
+      return stopLoop;
+    }
+
+    const observer = new IntersectionObserver(
+      ([entry]) => (entry.isIntersecting ? startLoop() : stopLoop()),
+      { rootMargin: "-160px 0px -160px 0px" },
+    );
+    observer.observe(root);
+
+    return () => {
+      observer.disconnect();
+      stopLoop();
+    };
   }, []);
 
   useGSAP(
@@ -71,6 +97,7 @@ export default function FocusAreas() {
       if (!cards.length) return;
 
       let active = true;
+      let visibilityObserver = null;
       const splits = [];
       let tween = null;
 
@@ -137,10 +164,24 @@ export default function FocusAreas() {
         ScrollTrigger.refresh();
       };
 
-      setup();
+      if (typeof IntersectionObserver === "undefined") {
+        setup();
+      } else {
+        visibilityObserver = new IntersectionObserver(
+          ([entry]) => {
+            if (!entry.isIntersecting) return;
+            visibilityObserver?.disconnect();
+            visibilityObserver = null;
+            setup();
+          },
+          { rootMargin: "0px 0px -160px 0px" },
+        );
+        visibilityObserver.observe(root);
+      }
 
       return () => {
         active = false;
+        visibilityObserver?.disconnect();
         tween?.kill();
         splits.forEach((split) => split.revert());
       };
