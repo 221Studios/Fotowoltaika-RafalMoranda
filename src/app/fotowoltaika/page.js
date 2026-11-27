@@ -3,6 +3,7 @@ import ResearchOutcomes from "@/components/ResearchOutcomes";
 import PhotovoltaicsLocalService, {
   PHOTOVOLTAICS_FAQ,
   PhotovoltaicsFaqSection,
+  PhotovoltaicsQuoteSection,
 } from "@/components/PhotovoltaicsLocalService/PhotovoltaicsLocalService";
 import JsonLd from "@/components/JsonLd";
 import { createPageMetadata, createServiceSchema } from "@/lib/site";
@@ -107,6 +108,7 @@ export default function PhotovoltaicsPage() {
         </p>
       </section>
 
+      <PhotovoltaicsQuoteSection />
       <ResearchOutcomes />
       <PhotovoltaicsFaqSection />
 

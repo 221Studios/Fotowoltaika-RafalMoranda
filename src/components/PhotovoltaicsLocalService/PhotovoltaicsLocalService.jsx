@@ -128,46 +128,50 @@ export default function PhotovoltaicsLocalService() {
       <div className={styles.researchAreas}>
         <ResearchAreas />
       </div>
-
-      <div className={`container ${styles.inner} ${styles.afterResearch}`}>
-        <section className={styles.quote} aria-labelledby="pv-quote-title">
-          <div className={styles.quoteLead}>
-            <p className={`mono ${styles.quoteEyebrow}`}>Bezpłatna wycena instalacji PV</p>
-            <h2 id="pv-quote-title">Sprawdź, jaka instalacja pasuje do Twojego budynku</h2>
-          </div>
-
-          <div className={styles.quoteContent}>
-            <p className={styles.quoteIntro}>
-              Dopasujemy moc instalacji, falownik i magazyn energii do zużycia
-              prądu oraz warunków montażu. Otrzymasz zakres prac i bezpłatną
-              wycenę.
-            </p>
-
-            <p className={styles.quoteFactsLabel}>Przygotuj, jeśli możesz:</p>
-            <ul className={styles.quoteFacts}>
-              <li>Roczne zużycie energii, np. z rachunku</li>
-              <li>Rodzaj budynku i dostępne miejsce</li>
-              <li>Nowa instalacja czy rozbudowa</li>
-            </ul>
-
-            <div className={styles.quoteActions}>
-              <Link className={styles.quoteButton} href="/kontakt">
-                Poproś o bezpłatną wycenę <span aria-hidden="true">↗</span>
-              </Link>
-              <a className={styles.quotePhone} href="tel:+48600306425">
-                <span className={styles.quotePhoneLabel}>Wolisz porozmawiać? Zadzwoń</span>
-                <span>+48 600 306 425</span>
-              </a>
-            </div>
-
-            <p className={styles.quoteNote}>
-              Nie masz wszystkich danych? Zacznij od tego, co już wiesz. Resztę
-              ustalimy w rozmowie.
-            </p>
-          </div>
-        </section>
-      </div>
     </section>
+  );
+}
+
+export function PhotovoltaicsQuoteSection() {
+  return (
+    <div className={`container ${styles.quoteContainer}`}>
+      <section className={styles.quote} aria-labelledby="pv-quote-title">
+        <div className={styles.quoteLead}>
+          <p className={`mono ${styles.quoteEyebrow}`}>Bezpłatna wycena instalacji PV</p>
+          <h2 id="pv-quote-title">Sprawdź, jaka instalacja pasuje do Twojego budynku</h2>
+        </div>
+
+        <div className={styles.quoteContent}>
+          <p className={styles.quoteIntro}>
+            Dopasujemy moc instalacji, falownik i magazyn energii do zużycia
+            prądu oraz warunków montażu. Otrzymasz zakres prac i bezpłatną
+            wycenę.
+          </p>
+
+          <p className={styles.quoteFactsLabel}>Przygotuj, jeśli możesz:</p>
+          <ul className={styles.quoteFacts}>
+            <li>Roczne zużycie energii, np. z rachunku</li>
+            <li>Rodzaj budynku i dostępne miejsce</li>
+            <li>Nowa instalacja czy rozbudowa</li>
+          </ul>
+
+          <div className={styles.quoteActions}>
+            <Link className={styles.quoteButton} href="/kontakt">
+              Poproś o bezpłatną wycenę <span aria-hidden="true">↗</span>
+            </Link>
+            <a className={styles.quotePhone} href="tel:+48600306425">
+              <span className={styles.quotePhoneLabel}>Wolisz porozmawiać? Zadzwoń</span>
+              <span>+48 600 306 425</span>
+            </a>
+          </div>
+
+          <p className={styles.quoteNote}>
+            Nie masz wszystkich danych? Zacznij od tego, co już wiesz. Resztę
+            ustalimy w rozmowie.
+          </p>
+        </div>
+      </section>
+    </div>
   );
 }
 
