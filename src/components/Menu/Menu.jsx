@@ -47,7 +47,12 @@ export default function Menu() {
     () => {
       const splitEls = gsap.utils.toArray(`.${styles.split}`);
       const splits = splitEls.map(
-        (el) => new SplitText(el, { type: "lines", mask: "lines" }),
+        (el) =>
+          new SplitText(el, {
+            aria: "none",
+            type: "lines",
+            mask: "lines",
+          }),
       );
       const lines = splits.flatMap((split) => split.lines);
       const reveals = gsap.utils.toArray(`.${styles.reveal}`);
@@ -122,6 +127,7 @@ export default function Menu() {
               label.querySelector("div") ||
               label;
             const wordSplit = new SplitText(line, {
+              aria: "none",
               type: "words",
               mask: "words",
               wordsClass: styles.word,

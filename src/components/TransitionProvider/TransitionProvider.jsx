@@ -146,6 +146,7 @@ export default function TransitionProvider({ children }) {
 
         title.textContent = pageLabelForDestination(to);
         splitRef.current = new SplitText(title, {
+          aria: "none",
           type: "words",
           mask: "words",
           wordsClass: styles.word,

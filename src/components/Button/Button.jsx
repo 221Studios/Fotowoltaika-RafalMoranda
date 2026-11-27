@@ -48,6 +48,7 @@ export default function Button({
       if (!alive || !desktopMq.matches) return;
 
       split = new SplitText(label, {
+        aria: "none",
         type: "words",
         mask: "words",
         wordsClass: styles.word,

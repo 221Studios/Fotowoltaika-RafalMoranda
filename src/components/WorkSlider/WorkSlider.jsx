@@ -175,6 +175,7 @@ export default function WorkSlider() {
       );
       const splits = texts.map((element) =>
         SplitText.create(element, {
+          aria: "none",
           type: "lines",
           mask: "lines",
           linesClass: styles.line,

@@ -274,6 +274,7 @@ export default function Copy({
 
         getAnimatableElements(root).forEach((element) => {
           const split = SplitText.create(element, {
+            aria: "none",
             type: isFlicker || isChars ? "chars" : isWords ? "words" : "lines",
             autoSplit: true,
             ...(isFlicker

@@ -97,6 +97,7 @@ export default function FocusAreas() {
           const texts = card.querySelectorAll("h2, p");
           const cardSplits = gsap.utils.toArray(texts).map((element) =>
             SplitText.create(element, {
+              aria: "none",
               type: "lines",
               mask: "lines",
               linesClass: styles.line,

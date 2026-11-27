@@ -33,7 +33,7 @@ export default function Footer() {
 
       const headingSplits = gsap.utils
         .toArray(`.${styles.footerWord}`)
-        .map((heading) => new SplitText(heading, { type: "chars" }));
+        .map((heading) => new SplitText(heading, { aria: "none", type: "chars" }));
       const headingChars = headingSplits.flatMap((split) => split.chars);
 
       const lineSplits = gsap.utils
@@ -41,7 +41,12 @@ export default function Footer() {
           `.${styles.footerLink} span, .${styles.quickContactTitle}, .${styles.quickContactLabel}, .${styles.quickContactText}`,
         )
         .map(
-          (element) => new SplitText(element, { type: "lines", mask: "lines" }),
+          (element) =>
+            new SplitText(element, {
+              aria: "none",
+              type: "lines",
+              mask: "lines",
+            }),
         );
       const contentLines = lineSplits.flatMap((split) => split.lines);
       const contactIcons = gsap.utils.toArray(

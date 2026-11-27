@@ -38,6 +38,7 @@ export default function Marquee() {
 
         const wordSets = lines.map((element) => {
           const split = SplitText.create(element, {
+            aria: "none",
             type: "words",
             mask: "words",
             wordsClass: styles.word,
