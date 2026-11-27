@@ -64,6 +64,7 @@ export default function PageHeader({
   theme = "default",
   backgroundImage,
   backgroundAlt = "",
+  animateText = false,
 }) {
   const sectionRef = useRef(null);
   const iconRef = useRef(null);
@@ -100,8 +101,22 @@ export default function PageHeader({
 
   const headingContent = (
     <h1 className={styles.heading}>
-      <span>{title}</span>
-      {subtitle ? <span className={styles.subtitle}>{subtitle}</span> : null}
+      {animateText ? (
+        <Copy animateOnScroll={false} delay={HEADING_DELAY}>
+          <span>{title}</span>
+        </Copy>
+      ) : (
+        <span>{title}</span>
+      )}
+      {subtitle ? (
+        animateText ? (
+          <Copy variant="flicker" animateOnScroll={false} delay={HEADING_DELAY + 0.2}>
+            <span className={styles.subtitle}>{subtitle}</span>
+          </Copy>
+        ) : (
+          <span className={styles.subtitle}>{subtitle}</span>
+        )
+      ) : null}
     </h1>
   );
 
@@ -151,7 +166,13 @@ export default function PageHeader({
             </button>
             {descriptionContent ? (
               backgroundImage ? (
-                descriptionContent
+                animateText ? (
+                  <Copy type="words" animateOnScroll={false} delay={META_DELAY}>
+                    {descriptionContent}
+                  </Copy>
+                ) : (
+                  descriptionContent
+                )
               ) : (
                 <Copy animateOnScroll={false} delay={META_DELAY}>
                   {descriptionContent}

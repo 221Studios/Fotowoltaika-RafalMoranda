@@ -65,6 +65,7 @@ export default function ElectricalPage() {
         theme="cctv"
         backgroundImage={HERO_IMAGE}
         backgroundAlt="Rozdzielnica elektryczna w budynku wykonana przez ALFA"
+        animateText
       />
 
       <ElectricalSeoContent />

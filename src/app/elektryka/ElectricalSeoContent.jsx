@@ -68,17 +68,17 @@ export default function ElectricalSeoContent() {
   return (
     <div className={shared.seoContent}>
       <section className={shared.scopeSection} aria-labelledby="elektryka-zakres">
-        <SectionHeader bullet left="Zakres prac" right="Elektryk · Kalisz" />
+        <Copy variant="flicker"><SectionHeader bullet left="Zakres prac" right="Elektryk · Kalisz" /></Copy>
 
         <div className={`container ${shared.sectionInner}`}>
           <div className={shared.introGrid}>
             <div>
-              <p className={`mono ${shared.eyebrow}`}>Od przyłącza do gniazdka</p>
-              <h2 id="elektryka-zakres">
+              <Copy variant="flicker"><p className={`mono ${shared.eyebrow}`}>Od przyłącza do gniazdka</p></Copy>
+              <Copy type="words"><h2 id="elektryka-zakres">
                 Instalacje elektryczne w domach, firmach i gospodarstwach
-              </h2>
+              </h2></Copy>
             </div>
-            <div className={shared.introCopy}>
+            <Copy><div className={shared.introCopy}>
               <p>
                 Wykonujemy nowe instalacje, wymieniamy stare i modernizujemy
                 rozdzielnice w Kaliszu i gminach powiatu kaliskiego. Prace
@@ -95,7 +95,7 @@ export default function ElectricalSeoContent() {
                 </Link>
                 .
               </p>
-            </div>
+            </div></Copy>
           </div>
 
           <div className={styles.scopeTimeline}>
@@ -185,7 +185,9 @@ export default function ElectricalSeoContent() {
               {ELECTRICAL_SCOPE_ITEMS.map(({ title, copy }, i) => (
                 <li key={title} className={styles.timelineItem}>
                   <span className={styles.timelineIndex}>{index(i)}</span>
-                  <h3>{title}</h3>
+                  <Copy type={i % 2 === 0 ? "words" : "lines"}>
+                    <h3>{title}</h3>
+                  </Copy>
                   <p>{copy}</p>
                 </li>
               ))}
@@ -195,25 +197,27 @@ export default function ElectricalSeoContent() {
       </section>
 
       <section className={shared.priceSection} aria-labelledby="elektryka-pomiary">
-        <SectionHeader bullet left="Pomiary elektryczne" right="Protokół i podpis D" />
+        <Copy><SectionHeader bullet left="Pomiary elektryczne" right="Protokół i podpis D" /></Copy>
 
         <div className={`container ${shared.priceInner}`}>
           <div className={shared.priceLead}>
             <p className={`mono ${shared.eyebrow}`}>Art. 62 Prawa budowlanego</p>
             <div className={shared.priceTitleRow}>
-              <Copy>
+              <Copy type="words">
                 <h2 id="elektryka-pomiary">
                   Pomiary elektryczne - kiedy są obowiązkowe?
                 </h2>
               </Copy>
 
               <div className={styles.measurementCopy}>
-                <p>
-                  Instalację elektryczną w budynku trzeba kontrolować co najmniej
-                  raz na 5 lat - także w domu jednorodzinnym. Pomiary odbiorcze
-                  wykonujemy też po nowej instalacji, wymianie rozdzielnicy i
-                  każdej większej przeróbce, zgodnie z normą PN-HD 60364-6.
-                </p>
+                <Copy type="words">
+                  <p>
+                    Instalację elektryczną w budynku trzeba kontrolować co najmniej
+                    raz na 5 lat - także w domu jednorodzinnym. Pomiary odbiorcze
+                    wykonujemy też po nowej instalacji, wymianie rozdzielnicy i
+                    każdej większej przeróbce, zgodnie z normą PN-HD 60364-6.
+                  </p>
+                </Copy>
                 <p>
                   Protokół podpisuje osoba ze świadectwem dozoru (D) z zakresem
                   kontrolno-pomiarowym. Zawiera wyniki każdej próby, użyty
@@ -232,26 +236,30 @@ export default function ElectricalSeoContent() {
       </section>
 
       <section className={styles.tableSection} aria-labelledby="elektryka-plyta">
-        <SectionHeader bullet left="Płyta indukcyjna" right="Gwarancja producenta" />
+        <Copy variant="flicker"><SectionHeader bullet left="Płyta indukcyjna" right="Gwarancja producenta" /></Copy>
 
         <div className={`container ${styles.tableInner}`}>
           <div className={styles.tableLead}>
-            <p className={`mono ${shared.eyebrow}`}>Stan warunków: {UPDATED_LABEL}</p>
-            <h2 id="elektryka-plyta">Płyta indukcyjna a gwarancja - co wymaga producent?</h2>
-            <p>
-              Nie każdy producent wymaga pieczątki w karcie. Przed podłączeniem
-              sprawdzamy warunki Twojej marki, a po podłączeniu wpisujemy je do
-              karty albo wystawiamy poświadczenie z numerem świadectwa
-              kwalifikacyjnego, datą i podpisem.
-            </p>
+            <Copy variant="flicker"><p className={`mono ${shared.eyebrow}`}>Stan warunków: {UPDATED_LABEL}</p></Copy>
+            <Copy><h2 id="elektryka-plyta">Płyta indukcyjna a gwarancja - co wymaga producent?</h2></Copy>
+            <Copy type="words">
+              <p>
+                Nie każdy producent wymaga pieczątki w karcie. Przed podłączeniem
+                sprawdzamy warunki Twojej marki, a po podłączeniu wpisujemy je do
+                karty albo wystawiamy poświadczenie z numerem świadectwa
+                kwalifikacyjnego, datą i podpisem.
+              </p>
+            </Copy>
           </div>
 
           <dl className={styles.dataTable}>
-            {INDUCTION_WARRANTY.map(({ brand, requirement }) => (
-              <div key={brand} className={styles.dataRow}>
-                <dt>{brand}</dt>
-                <dd>{requirement}</dd>
-              </div>
+            {INDUCTION_WARRANTY.map(({ brand, requirement }, i) => (
+              <Copy key={brand} type={i % 2 === 0 ? "words" : "lines"}>
+                <div className={styles.dataRow}>
+                  <dt>{brand}</dt>
+                  <dd>{requirement}</dd>
+                </div>
+              </Copy>
             ))}
           </dl>
         </div>
@@ -261,20 +269,20 @@ export default function ElectricalSeoContent() {
         className={`${shared.scopeSection} ${styles.pricingSection}`}
         aria-labelledby="elektryka-ceny"
       >
-        <SectionHeader bullet left="Ceny 2026" right="Elektryk · Kalisz" />
+        <Copy><SectionHeader bullet left="Ceny 2026" right="Elektryk · Kalisz" /></Copy>
 
         <div className={`container ${shared.sectionInner}`}>
           <div className={shared.introGrid}>
             <div>
-              <p className={`mono ${shared.eyebrow}`}>
+              <Copy variant="flicker"><p className={`mono ${shared.eyebrow}`}>
                 Aktualizacja: {UPDATED_LABEL}
-              </p>
-              <h2 id="elektryka-ceny">
+              </p></Copy>
+              <Copy><h2 id="elektryka-ceny">
                 Ile kosztują prace elektryczne w 2026 r.?
-              </h2>
+              </h2></Copy>
             </div>
 
-            <div className={shared.introCopy}>
+            <Copy><div className={shared.introCopy}>
               <p>
                 To widełki z cenników firm w Polsce, a nie nasza oferta. Cenę
                 ustalamy po oględzinach - zależy od liczby punktów i obwodów,
@@ -288,7 +296,7 @@ export default function ElectricalSeoContent() {
               <Button href="/kontakt" className={styles.pricingCta}>
                 Umów bezpłatne oględziny i wycenę
               </Button>
-            </div>
+            </div></Copy>
           </div>
 
           <dl className={`${shared.scopeList} ${styles.pricingList}`}>
@@ -308,14 +316,14 @@ export default function ElectricalSeoContent() {
       </section>
 
       <section className={styles.trustSection} aria-labelledby="elektryka-kto">
-        <SectionHeader bullet left="Kwalifikacje i dojazd" right="Ceków · Kalisz" />
+        <Copy variant="flicker"><SectionHeader bullet left="Kwalifikacje i dojazd" right="Ceków · Kalisz" /></Copy>
 
         <div className={`container ${styles.trustInner}`}>
           <div className={styles.trustCopy}>
-            <p className={`mono ${shared.eyebrow}`}>Kto wykonuje prace</p>
-            <h2 id="elektryka-kto">Elektryk z uprawnieniami E i D, 30 minut od Kalisza</h2>
+            <Copy variant="flicker"><p className={`mono ${shared.eyebrow}`}>Kto wykonuje prace</p></Copy>
+            <Copy type="words"><h2 id="elektryka-kto">Elektryk z uprawnieniami E i D, 30 minut od Kalisza</h2></Copy>
 
-            <ul className={styles.credentials}>
+            <Copy><ul className={styles.credentials}>
               <li>
                 <strong>Świadectwa kwalifikacyjne E i D, grupa 1</strong>
                 <span>
@@ -338,9 +346,9 @@ export default function ElectricalSeoContent() {
                   awarii.
                 </span>
               </li>
-            </ul>
+            </ul></Copy>
 
-            <p className={`mono ${styles.listLabel}`}>Gdzie dojeżdżamy</p>
+            <Copy variant="flicker"><p className={`mono ${styles.listLabel}`}>Gdzie dojeżdżamy</p></Copy>
             <ul className={styles.areaList} aria-label="Obszar działania">
               {SERVICE_AREA.map((place) => (
                 <li key={place}>{place}</li>
@@ -370,20 +378,22 @@ export default function ElectricalSeoContent() {
         className={shared.faqSection}
         aria-labelledby="elektryka-faq"
       >
-        <SectionHeader bullet left="Najczęstsze pytania" right="Elektryk Kalisz" />
+        <Copy><SectionHeader bullet left="Najczęstsze pytania" right="Elektryk Kalisz" /></Copy>
 
         <div className={`container ${shared.faqInner}`}>
-          <div className={shared.faqHeading}>
+          <Copy><div className={shared.faqHeading}>
             <p className={`mono ${shared.eyebrow}`}>Przepisy i praktyka</p>
             <h2 id="elektryka-faq">O co pytają klienci przed pracami elektrycznymi?</h2>
-          </div>
+          </div></Copy>
 
           <div className={shared.faqList}>
             {ELECTRICAL_FAQ_ITEMS.map(({ question, answer }, i) => (
               <details key={question} className={shared.faqItem}>
                 <summary>
                   <span className={`mono ${shared.faqIndex}`}>{index(i)}</span>
-                  <span className={shared.question}>{question}</span>
+                  <Copy type={i % 2 === 0 ? "words" : "lines"}>
+                    <span className={shared.question}>{question}</span>
+                  </Copy>
                   <span className={shared.plus} aria-hidden="true" />
                 </summary>
                 <p className={shared.answer}>{answer}</p>
