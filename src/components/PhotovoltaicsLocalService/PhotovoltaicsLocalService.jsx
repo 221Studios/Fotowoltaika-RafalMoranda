@@ -41,13 +41,13 @@ export default function PhotovoltaicsLocalService() {
       <div className={`container ${styles.inner}`}>
         <header className={styles.header}>
           <p className={`mono ${styles.eyebrow}`}>ALFA Rafał Morańda · Fotowoltaika</p>
-          <h2 id="local-pv-title">Instalacja dobrana do Twojego zużycia energii</h2>
+          <h2 id="local-pv-title">Instalacja fotowoltaiczna dobrana do Twojego zużycia energii</h2>
           <p className={styles.intro}>
             Fotowoltaika powinna odpowiadać temu, jak korzystasz z prądu.
-            ALFA z Cekowa oferuje dobór, montaż i serwis instalacji dla domów
-            i firm w Kaliszu oraz okolicy. Zacznij od rozmowy o budynku,
-            zużyciu energii i planach rozbudowy - na tej podstawie ustalimy
-            zakres rozwiązania i wyceny.
+            ALFA dobiera, montuje i serwisuje instalacje dla domów i firm.
+            Projekt opieramy na zużyciu energii, warunkach montażu i planach
+            rozbudowy. Na tej podstawie ustalamy zakres prac i przygotowujemy
+            wycenę instalacji PV.
           </p>
         </header>
 
@@ -125,7 +125,7 @@ export default function PhotovoltaicsLocalService() {
         <div className={styles.installations}>
           <div className={styles.installationsHeader}>
             <p className={`mono ${styles.eyebrow}`}>Realizacje ALFA</p>
-            <h3>Zobacz urządzenia i montaże z regionu</h3>
+            <h3>Zobacz wykonane instalacje fotowoltaiczne</h3>
             <p>
               Zdjęcia i zestawienia wyposażenia pomogą Ci porównać różne
               rozwiązania. Urządzenia dla Twojego budynku dobieramy indywidualnie.

@@ -6,10 +6,10 @@ import JsonLd from "@/components/JsonLd";
 import { createPageMetadata, createServiceSchema } from "@/lib/site";
 
 const DESCRIPTION =
-  "Fotowoltaika Kalisz: dobór, montaż i serwis dla domu i firmy. Magazyny energii, realizacje ALFA z regionu i bezpłatna wycena instalacji.";
+  "Fotowoltaika dla domu i firmy: dobór instalacji PV, montaż, uruchomienie i serwis. Sprawdź magazyny energii i poproś o wycenę rozwiązania.";
 
 export const metadata = createPageMetadata({
-  title: "Fotowoltaika w Kaliszu - montaż i serwis",
+  title: "Fotowoltaika - montaż i serwis dla domu i firmy",
   description: DESCRIPTION,
   path: "/fotowoltaika/",
   image: "/images/research/banner.webp",
@@ -38,9 +38,9 @@ export default function PhotovoltaicsPage() {
       <JsonLd data={SERVICE_SCHEMA} />
       <JsonLd data={FAQ_SCHEMA} />
       <PageHeader
-        title="Fotowoltaika w Kaliszu"
-        subtitle="dla domu i firmy"
-        description="Dobór, montaż, uruchomienie i serwis instalacji fotowoltaicznych oraz magazynów energii. Firma ALFA działa z Cekowa i obsługuje Kalisz oraz region."
+        title="Fotowoltaika dla domu i firmy"
+        subtitle="Dobór, montaż i serwis"
+        description="Dobieramy moduły, falownik i magazyn energii do zużycia oraz warunków budynku. Montujemy, uruchamiamy i serwisujemy instalacje fotowoltaiczne dla domów i firm."
         icon="SunIcon"
       />
 
@@ -75,17 +75,14 @@ export default function PhotovoltaicsPage() {
             </a>
           </article>
           <article>
-            <h3>Dotacje miejskie w Kaliszu</h3>
+            <h3>Co wpływa na opłacalność fotowoltaiki?</h3>
             <p>
-              Miejskie wsparcie i nabory mogą się zmieniać. Aktualna strona
-              miasta opisuje programy ekologiczne oraz doradztwo klimatyczne;
-              przed decyzją sprawdź, czy nabór obejmuje konkretnie planowane
-              urządzenie. Nie zakładamy, że miejska dotacja do wymiany źródła
-              ciepła obejmuje samą instalację fotowoltaiczną.
+              Znaczenie mają profil zużycia energii, moc instalacji, koszt
+              urządzeń i montażu oraz sposób wykorzystania wyprodukowanego prądu.
+              Przed wyborem porównaj oferty o tym samym zakresie i sprawdź
+              warunki rozliczania energii. Wynik zależy od danych budynku
+              i aktualnych zasad, dlatego warto ocenić je dla konkretnej instalacji.
             </p>
-            <a href="https://www.kalisz.pl/dla-mieszkanca/ochrona-srodowiska/life-after-coal-pl/dla-mieszkancow" target="_blank" rel="noreferrer">
-              Informacje miasta Kalisza o programach <span aria-hidden="true">↗</span>
-            </a>
           </article>
           <article>
             <h3>Zgłoszenie do operatora sieci</h3>
