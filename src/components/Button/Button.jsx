@@ -64,8 +64,9 @@ export default function Button({
 
       const applyShift = () => {
         if (!alive || !split) return;
-        words.forEach((word) => {
-          word.style.setProperty("--shift", `${word.offsetHeight}px`);
+        const wordHeights = words.map((word) => word.offsetHeight);
+        words.forEach((word, index) => {
+          word.style.setProperty("--shift", `${wordHeights[index]}px`);
         });
       };
 
