@@ -1,7 +1,7 @@
 .localService {
   background: var(--base-100);
   color: var(--base-500);
-  padding-block: clamp(5rem, 10vw, 10rem);
+  padding-block: clamp(5rem, 10vw, 10rem) 0;
 }
 
 .inner {
@@ -52,7 +52,7 @@
 }
 
 .researchAreas {
-  margin-block: clamp(3rem, 7vw, 6rem);
+  margin-top: clamp(3rem, 7vw, 6rem);
 }
 
 .detail {

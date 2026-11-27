@@ -172,7 +172,7 @@ p.mono.lg {
 }
 
 .pv-guidance {
-  padding-block: clamp(4rem, 8vw, 8rem);
+  padding-block: clamp(1.5rem, 3vw, 3rem) clamp(4rem, 8vw, 8rem);
 }
 
 .pv-guidance > .mono {
