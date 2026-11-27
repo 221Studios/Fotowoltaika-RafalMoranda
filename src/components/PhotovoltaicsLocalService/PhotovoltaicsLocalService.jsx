@@ -28,10 +28,24 @@ export default function PhotovoltaicsLocalService() {
         <header className={styles.header}>
           <p className={`mono ${styles.eyebrow}`}>ALFA Rafał Morańda · Fotowoltaika</p>
           <h2 id="local-pv-title">Instalacja fotowoltaiczna dobrana do Twojego zużycia energii</h2>
-          <p className={styles.intro}>
-            Zobacz, które decyzje wpływają na projekt, montaż i późniejszą
-            obsługę instalacji.
-          </p>
+          <ul className={styles.intro}>
+            <li className={styles.introItem}>
+              <span className={styles.introCheck} aria-hidden="true">✓</span>
+              <span>Praktyka instalacyjna od 1998 roku</span>
+            </li>
+            <li className={styles.introItem}>
+              <span className={styles.introCheck} aria-hidden="true">✓</span>
+              <span>Własne, wykwalifikowane ekipy</span>
+            </li>
+            <li className={styles.introItem}>
+              <span className={styles.introCheck} aria-hidden="true">✓</span>
+              <span>Certyfikaty i uprawnienia SEP</span>
+            </li>
+            <li className={styles.introItem}>
+              <span className={styles.introCheck} aria-hidden="true">✓</span>
+              <span>Firma ALFA działa od 2005 roku</span>
+            </li>
+          </ul>
         </header>
 
         <div className={styles.detailsGrid}>

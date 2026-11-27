@@ -38,9 +38,39 @@
 
 .intro {
   grid-area: intro;
+  display: flex;
+  flex-direction: column;
+  align-self: stretch;
   max-width: 39rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
   font-size: clamp(1.125rem, 1.6vw, 1.4rem);
-  line-height: 1.5;
+  line-height: 1.35;
+}
+
+.introItem {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  gap: 1rem;
+  padding-block: 0.8rem;
+  border-top: 1px dashed var(--base-200);
+}
+
+.introItem:last-child {
+  border-bottom: 1px dashed var(--base-200);
+}
+
+.introCheck {
+  display: flex;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: center;
+  width: 1.75rem;
+  font-size: 1.7rem;
+  line-height: 1;
+  color: var(--brand-red);
 }
 
 .detailsGrid {
