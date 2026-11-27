@@ -114,7 +114,6 @@ export default function Copy({
       let played = false;
       let rebuildTimer = null;
       let tween = null;
-      let visibilityObserver = null;
       const splits = [];
       const triggers = [];
 
@@ -295,24 +294,10 @@ export default function Copy({
         });
       };
 
-      if (animateOnScroll && "IntersectionObserver" in window) {
-        visibilityObserver = new IntersectionObserver(
-          ([entry]) => {
-            if (!entry.isIntersecting) return;
-            visibilityObserver?.disconnect();
-            visibilityObserver = null;
-            build();
-          },
-          { rootMargin: "200px 0px" },
-        );
-        visibilityObserver.observe(root);
-      } else {
-        build();
-      }
+      build();
 
       return () => {
         active = false;
-        visibilityObserver?.disconnect();
         destroy();
       };
     },
