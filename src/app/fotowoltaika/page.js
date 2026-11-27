@@ -1,4 +1,5 @@
 import PageHeader from "@/components/PageHeader";
+import Copy from "@/components/Copy";
 import PhotovoltaicsLocalService, {
   PHOTOVOLTAICS_FAQ,
   PhotovoltaicsFaqSection,
@@ -50,10 +51,10 @@ export default function PhotovoltaicsPage() {
       <PhotovoltaicsLocalService />
 
       <section className="container pv-guidance" id="dotacje-przylaczenia" aria-labelledby="pv-guidance-title">
-        <p className="mono">Praktyczny przewodnik · aktualizacja 2 listopada 2026</p>
-        <h2 id="pv-guidance-title">Dotacje i zgłoszenia instalacji</h2>
+        <Copy variant="flicker"><p className="mono">Praktyczny przewodnik · aktualizacja 2 listopada 2026</p></Copy>
+        <Copy><h2 id="pv-guidance-title">Dotacje i zgłoszenia instalacji</h2></Copy>
         <div className="pv-guidance-grid">
-          <article>
+          <Copy><article>
             <h3>Przydomowe Magazyny Energii 2</h3>
             <p>
               Według informacji NFOŚiGW nabór trwa od 20 października 2026 r.
@@ -71,8 +72,8 @@ export default function PhotovoltaicsPage() {
             <a href="https://przydomowemagazyny.gov.pl/o-programie/" target="_blank" rel="noreferrer">
               Zasady programu i wniosek NFOŚiGW <span aria-hidden="true">↗</span>
             </a>
-          </article>
-          <article>
+          </article></Copy>
+          <Copy><article>
             <h3>Co wpływa na opłacalność fotowoltaiki?</h3>
             <p>
               Znaczenie mają profil zużycia energii, moc instalacji, koszt
@@ -81,8 +82,8 @@ export default function PhotovoltaicsPage() {
               warunki rozliczania energii. Wynik zależy od danych budynku
               i aktualnych zasad, dlatego warto ocenić je dla konkretnej instalacji.
             </p>
-          </article>
-          <article>
+          </article></Copy>
+          <Copy><article>
             <h3>Zgłoszenie do operatora sieci</h3>
             <p>
               Właściwego operatora ustala się dla adresu instalacji, na przykład
@@ -94,14 +95,14 @@ export default function PhotovoltaicsPage() {
             <a href="https://energa-operator.pl/przylaczenie-do-sieci/przylaczanie-wytworcy-energii/mikroinstalacja" target="_blank" rel="noreferrer">
               Proces przyłączenia mikroinstalacji - Energa-Operator <span aria-hidden="true">↗</span>
             </a>
-          </article>
+          </article></Copy>
         </div>
-        <p className="pv-guidance-note">
+        <Copy><p className="pv-guidance-note">
           Dostępność wsparcia zależy od rodzaju urządzeń, daty inwestycji i
           warunków naboru. Przed zakupem sprawdź aktualny regulamin oraz
           kwalifikowalność kosztów. Informacje mają charakter orientacyjny;
           ostateczne warunki potwierdza właściwa instytucja lub operator sieci.
-        </p>
+        </p></Copy>
       </section>
 
       <PhotovoltaicsQuoteSection />

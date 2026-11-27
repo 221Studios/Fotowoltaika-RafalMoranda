@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Copy from "@/components/Copy";
 import ResearchAreas from "@/components/ResearchAreas/ResearchAreas";
 import SectionHeader from "@/components/SectionHeader";
 import styles from "./PhotovoltaicsLocalService.module.css";
@@ -26,9 +27,9 @@ export default function PhotovoltaicsLocalService() {
     <section className={styles.localService} aria-labelledby="local-pv-title">
       <div className={`container ${styles.inner}`}>
         <header className={styles.header}>
-          <p className={`mono ${styles.eyebrow}`}>ALFA Rafał Morańda · Fotowoltaika</p>
-          <h2 id="local-pv-title">Instalacja fotowoltaiczna dobrana do Twojego zużycia energii</h2>
-          <ul className={styles.intro}>
+          <Copy variant="flicker"><p className={`mono ${styles.eyebrow}`}>ALFA Rafał Morańda · Fotowoltaika</p></Copy>
+          <Copy><h2 id="local-pv-title">Instalacja fotowoltaiczna dobrana do Twojego zużycia energii</h2></Copy>
+          <Copy><ul className={styles.intro}>
             <li className={styles.introItem}>
               <span className={styles.introCheck} aria-hidden="true">✓</span>
               <span>Praktyka instalacyjna od 1998 roku</span>
@@ -45,11 +46,11 @@ export default function PhotovoltaicsLocalService() {
               <span className={styles.introCheck} aria-hidden="true">✓</span>
               <span>Firma ALFA działa od 2005 roku</span>
             </li>
-          </ul>
+          </ul></Copy>
         </header>
 
         <div className={styles.detailsGrid}>
-          <article className={styles.detail}>
+          <Copy><article className={styles.detail}>
             <p className={`mono ${styles.detailLabel}`}>01 · Dom i firma</p>
             <h3>Dobór zaczyna się od potrzeb budynku</h3>
             <p>
@@ -59,8 +60,8 @@ export default function PhotovoltaicsLocalService() {
               montażu, kierunek modułów, zacienienie oraz warunki instalacji
               elektrycznej. Większa moc nie zastępuje właściwego projektu.
             </p>
-          </article>
-          <article className={styles.detail}>
+          </article></Copy>
+          <Copy><article className={styles.detail}>
             <p className={`mono ${styles.detailLabel}`}>02 · Etapy współpracy</p>
             <h3>Od rozmowy i oględzin do montażu</h3>
             <p>
@@ -70,8 +71,8 @@ export default function PhotovoltaicsLocalService() {
               uruchomienie. W ofercie ustalamy także zakres dokumentacji,
               formalności i przekazania informacji o obsłudze instalacji.
             </p>
-          </article>
-          <article className={styles.detail} id="magazyny-energii">
+          </article></Copy>
+          <Copy><article className={styles.detail} id="magazyny-energii">
             <p className={`mono ${styles.detailLabel}`}>03 · Magazyny energii</p>
             <h3>Przechowaj energię do wykorzystania później</h3>
             <p>
@@ -82,8 +83,8 @@ export default function PhotovoltaicsLocalService() {
               odpowiedniej konfiguracji - sam magazyn go nie gwarantuje.
             </p>
             <p><Link href="/kontakt">Zapytaj o dobór magazynu energii →</Link></p>
-          </article>
-          <article className={styles.detail}>
+          </article></Copy>
+          <Copy><article className={styles.detail}>
             <p className={`mono ${styles.detailLabel}`}>04 · Serwis</p>
             <h3>Kontakt także po uruchomieniu instalacji</h3>
             <p>
@@ -93,8 +94,8 @@ export default function PhotovoltaicsLocalService() {
               miejscowość i opis problemu; pomocny będzie komunikat z aplikacji.
               Zakres dalszych czynności i termin ustalamy po przyjęciu zgłoszenia.
             </p>
-          </article>
-          <article className={styles.detail}>
+          </article></Copy>
+          <Copy><article className={styles.detail}>
             <p className={`mono ${styles.detailLabel}`}>05 · Miejsce montażu</p>
             <h3>Na dachu czy na gruncie?</h3>
             <p>
@@ -105,8 +106,8 @@ export default function PhotovoltaicsLocalService() {
               warianty porównujemy dla konkretnej nieruchomości, zamiast
               zakładać jeden układ dla każdego domu.
             </p>
-          </article>
-          <article className={styles.detail}>
+          </article></Copy>
+          <Copy><article className={styles.detail}>
             <p className={`mono ${styles.detailLabel}`}>06 · Rozbudowa instalacji</p>
             <h3>Nowe potrzeby, istniejące urządzenia</h3>
             <p>
@@ -116,7 +117,7 @@ export default function PhotovoltaicsLocalService() {
               rozbudowy. Jeśli planujesz kolejne urządzenia dopiero za jakiś
               czas, powiedz o tym przy pierwszej wycenie.
             </p>
-          </article>
+          </article></Copy>
         </div>
 
       </div>
@@ -133,24 +134,24 @@ export function PhotovoltaicsQuoteSection() {
     <div className={`container ${styles.quoteContainer}`}>
       <section className={styles.quote} aria-labelledby="pv-quote-title">
         <div className={styles.quoteLead}>
-          <p className={`mono ${styles.quoteEyebrow}`}>Bezpłatna wycena instalacji PV</p>
-          <h2 id="pv-quote-title">Sprawdź, jaka instalacja pasuje do Twojego budynku</h2>
+          <Copy variant="flicker"><p className={`mono ${styles.quoteEyebrow}`}>Bezpłatna wycena instalacji PV</p></Copy>
+          <Copy><h2 id="pv-quote-title">Sprawdź, jaka instalacja pasuje do Twojego budynku</h2></Copy>
         </div>
 
         <div className={styles.quoteContent}>
-          <p className={styles.quoteIntro}>
+          <Copy><p className={styles.quoteIntro}>
             Na podstawie tych informacji przygotujemy zakres prac i bezpłatną
             wycenę dla Twojego budynku.
-          </p>
+          </p></Copy>
 
-          <p className={styles.quoteFactsLabel}>Przygotuj, jeśli możesz:</p>
-          <ul className={styles.quoteFacts}>
+          <Copy><p className={styles.quoteFactsLabel}>Przygotuj, jeśli możesz:</p></Copy>
+          <Copy><ul className={styles.quoteFacts}>
             <li>Rachunek za prąd z rocznym zużyciem</li>
             <li>Zdjęcie dachu lub miejsca planowanego montażu</li>
             <li>Przy rozbudowie: model falownika i zdjęcie obecnej instalacji</li>
-          </ul>
+          </ul></Copy>
 
-          <div className={styles.quoteActions}>
+          <Copy><div className={styles.quoteActions}>
             <Link className={styles.quoteButton} href="/kontakt">
               Poproś o bezpłatną wycenę <span aria-hidden="true">↗</span>
             </Link>
@@ -158,12 +159,12 @@ export function PhotovoltaicsQuoteSection() {
               <span className={styles.quotePhoneLabel}>Wolisz porozmawiać? Zadzwoń</span>
               <span>+48 600 306 425</span>
             </a>
-          </div>
+          </div></Copy>
 
-          <p className={styles.quoteNote}>
+          <Copy><p className={styles.quoteNote}>
             Nie masz wszystkich danych? Zacznij od tego, co już wiesz. Resztę
             ustalimy w rozmowie.
-          </p>
+          </p></Copy>
         </div>
       </section>
     </div>
@@ -177,13 +178,13 @@ export function PhotovoltaicsFaqSection() {
       className={styles.faqSection}
       aria-labelledby="pv-faq-title"
     >
-      <SectionHeader bullet left="Najczęstsze pytania" right="Fotowoltaika" />
+      <Copy variant="flicker"><SectionHeader bullet left="Najczęstsze pytania" right="Fotowoltaika" /></Copy>
 
       <div className={`container ${styles.faqInner}`}>
-        <div className={styles.faqHeading}>
+        <Copy><div className={styles.faqHeading}>
           <p className={`mono ${styles.eyebrow}`}>Przed wyborem instalacji</p>
           <h2 id="pv-faq-title">Pytania o fotowoltaikę i magazyny energii</h2>
-        </div>
+        </div></Copy>
 
         <div className={styles.faqList}>
           {PHOTOVOLTAICS_FAQ.map(({ question, answer }, index) => (
@@ -192,7 +193,7 @@ export function PhotovoltaicsFaqSection() {
                 <span className={`mono ${styles.faqIndex}`}>
                   {String(index + 1).padStart(2, "0")}
                 </span>
-                <span className={styles.question}>{question}</span>
+                <Copy><span className={styles.question}>{question}</span></Copy>
                 <span className={styles.plus} aria-hidden="true" />
               </summary>
               <p className={styles.answer}>{answer}</p>

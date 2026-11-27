@@ -14,6 +14,7 @@ import {
 } from "@unlocalhosted/dither-icons";
 
 import DitherImage from "@/components/DitherImage/DitherImage";
+import Copy from "@/components/Copy";
 import { BRAND_COLORS } from "@/lib/brandColors";
 
 gsap.registerPlugin(ScrollTrigger, useGSAP);
@@ -107,15 +108,15 @@ export default function ResearchAreas() {
           <article key={title} className={styles.area}>
             <div className={styles.panel}>
               <div className={styles.main}>
-                <h2 className={styles.title}>{title}</h2>
-                <p className="lg">{description}</p>
+                <Copy><h2 className={styles.title}>{title}</h2></Copy>
+                <Copy><p className="lg">{description}</p></Copy>
               </div>
 
               <div className={styles.side}>
                 <div className={`di-trigger ${styles.icon}`}>
                   <Icon size={160} texture="dither" animate />
                 </div>
-                <p className="mono sm">{label}</p>
+                <Copy variant="flicker"><p className="mono sm">{label}</p></Copy>
               </div>
             </div>
           </article>
