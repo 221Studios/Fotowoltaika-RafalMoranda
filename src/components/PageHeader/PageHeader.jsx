@@ -112,7 +112,7 @@ export default function PageHeader({
   return (
     <section
       ref={sectionRef}
-      className={`${styles.pageHeader}${theme === "cctv" ? ` ${styles.cctv}` : ""}`}
+      className={`${styles.pageHeader}${theme === "cctv" ? ` ${styles.cctv}` : ""}${theme === "photovoltaics" ? ` ${styles.photovoltaics}` : ""}`}
     >
       {backgroundImage ? (
         <div className={styles.background}>

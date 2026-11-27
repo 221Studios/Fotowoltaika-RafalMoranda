@@ -12,6 +12,10 @@
   background: linear-gradient(135deg, var(--base-200) 0%, #242424 58%, #171717 100%);
 }
 
+.photovoltaics {
+  height: max(65svh, 40rem);
+}
+
 .background {
   position: absolute;
   inset: 0;
@@ -259,6 +263,10 @@
 @media (max-width: 768px) {
   .pageHeader {
     height: 75svh;
+  }
+
+  .pageHeader.photovoltaics {
+    height: max(75svh, 44rem);
   }
 
   .pageHeader.cctv {

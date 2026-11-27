@@ -40,8 +40,9 @@ export default function PhotovoltaicsPage() {
       <PageHeader
         title="Fotowoltaika dla domu i firmy"
         subtitle="Dobór, montaż i serwis"
-        description="Dobieramy moduły, falownik i magazyn energii do zużycia oraz warunków budynku. Montujemy, uruchamiamy i serwisujemy instalacje fotowoltaiczne dla domów i firm."
+        description="Projektujemy instalacje PV dla domów i firm. Dobieramy moduły, falownik i magazyn energii do zużycia oraz warunków budynku."
         icon="SunIcon"
+        theme="photovoltaics"
       />
 
       <PhotovoltaicsLocalService />
