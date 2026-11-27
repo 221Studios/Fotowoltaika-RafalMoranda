@@ -1,11 +1,9 @@
-import { SITE_URL } from "@/lib/site";
+import { IS_PREVIEW_BUILD, SITE_URL } from "@/lib/site";
 
 export const dynamic = "force-static";
 
 export default function robots() {
-  const isPreview = Boolean(process.env.NEXT_PUBLIC_BASE_PATH);
-
-  if (isPreview) {
+  if (IS_PREVIEW_BUILD) {
     return {
       rules: { userAgent: "*", disallow: "/" },
     };

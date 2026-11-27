@@ -1,4 +1,7 @@
 export const SITE_URL = "https://www.moranda.com.pl";
+export const IS_PREVIEW_BUILD =
+  process.env.NEXT_PUBLIC_IS_PREVIEW === "true" ||
+  Boolean(process.env.NEXT_PUBLIC_BASE_PATH);
 export const SITE_NAME = "ALFA Rafał Morańda";
 export const SITE_SHORT_NAME = "ALFA";
 export const SITE_DESCRIPTION =

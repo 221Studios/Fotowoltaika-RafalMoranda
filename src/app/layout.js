@@ -1,16 +1,17 @@
 import "./globals.css";
 
-import { Google_Sans_Flex, Google_Sans_Code, Manrope } from "next/font/google";
+import { Google_Sans_Flex, Google_Sans_Code } from "next/font/google";
 
 import ClientLayout from "@/components/ClientLayout";
 import Menu from "@/components/Menu";
 import Footer from "@/components/Footer";
-import DitherCursorTrail from "@/components/DitherCursorTrail";
+import OptionalDitherCursorTrail from "@/components/OptionalDitherCursorTrail";
 import JsonLd from "@/components/JsonLd";
 import WhatsAppWidget from "@/components/WhatsAppWidget";
 import {
   BUSINESS_SCHEMA,
   DEFAULT_OG_IMAGE,
+  IS_PREVIEW_BUILD,
   SITE_DESCRIPTION,
   SITE_NAME,
   SITE_URL,
@@ -25,13 +26,6 @@ const googleSansCode = Google_Sans_Code({
   variable: "--font-google-sans-code",
   subsets: ["latin", "latin-ext"],
 });
-
-const manrope = Manrope({
-  variable: "--font-manrope",
-  subsets: ["latin", "latin-ext"],
-});
-
-const isPreview = Boolean(process.env.NEXT_PUBLIC_BASE_PATH);
 
 export const metadata = {
   metadataBase: new URL(SITE_URL),
@@ -50,7 +44,7 @@ export const metadata = {
     address: false,
     telephone: false,
   },
-  robots: isPreview
+  robots: IS_PREVIEW_BUILD
     ? { index: false, follow: false, noarchive: true }
     : {
         index: true,
@@ -89,7 +83,7 @@ export default function RootLayout({ children }) {
   return (
     <html
       lang="pl"
-      className={`${googleSansFlex.variable} ${googleSansCode.variable} ${manrope.variable}`}
+      className={`${googleSansFlex.variable} ${googleSansCode.variable}`}
     >
       <body>
         <JsonLd data={BUSINESS_SCHEMA} />
@@ -97,7 +91,7 @@ export default function RootLayout({ children }) {
           <Menu />
           {children}
           <Footer />
-          <DitherCursorTrail />
+          <OptionalDitherCursorTrail />
         </ClientLayout>
         <WhatsAppWidget />
       </body>

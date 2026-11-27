@@ -1,11 +1,10 @@
-import Image from "next/image";
 import Link from "next/link";
 
 import Copy from "@/components/Copy";
 import InstallationCard from "@/components/InstallationCard/InstallationCard";
 import JsonLd from "@/components/JsonLd";
 import { INSTALLATIONS } from "@/data/installations";
-import { withBasePath } from "@/lib/withBasePath";
+import ResponsiveHeroImage from "@/components/ResponsiveHeroImage";
 import { createPageMetadata, createServiceSchema } from "@/lib/site";
 import KaliszLocalIntro from "./KaliszLocalIntro";
 import styles from "./kalisz.module.css";
@@ -139,15 +138,7 @@ export default function KaliszPage() {
 
       <section className={styles.hero}>
         <div className={styles.heroImage} aria-hidden="true">
-          <Image
-            src={withBasePath("/images/home/hero.webp")}
-            alt=""
-            width={2560}
-            height={1067}
-            loading="eager"
-            fetchPriority="high"
-            unoptimized
-          />
+          <ResponsiveHeroImage />
         </div>
         <div className={styles.heroShade} aria-hidden="true" />
         <div className={`container ${styles.heroContent}`}>

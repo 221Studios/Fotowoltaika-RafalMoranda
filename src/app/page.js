@@ -19,7 +19,7 @@ import Marquee from "@/components/Marquee";
 import RegionalServiceMap from "@/components/RegionalServiceMap/RegionalServiceMap";
 import RecentInstallations from "@/components/RecentInstallations/RecentInstallations";
 import CustomerReviews from "@/components/CustomerReviews/CustomerReviews";
-import { withBasePath } from "@/lib/withBasePath";
+import ResponsiveHeroImage from "@/components/ResponsiveHeroImage";
 
 import {
   PRELOADER_EASE,
@@ -121,16 +121,7 @@ export default function Home() {
         data-hero-intro={showPreloader ? "" : undefined}
       >
         <div className={styles.heroBg}>
-          <Image
-            className={styles.heroImage}
-            src={withBasePath("/images/home/hero.webp")}
-            alt=""
-            width={2560}
-            height={1067}
-            loading="eager"
-            fetchPriority="high"
-            unoptimized
-          />
+          <ResponsiveHeroImage className={styles.heroImage} />
         </div>
         <div className={styles.heroHeader}>
           <Copy

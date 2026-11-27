@@ -5,6 +5,7 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
+    "build:preview": "NEXT_PUBLIC_IS_PREVIEW=true next build",
     "start": "next start"
   },
   "dependencies": {
