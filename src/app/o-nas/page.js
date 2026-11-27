@@ -24,11 +24,12 @@ export default function FirmPage() {
         description={
           <>
             Własne kompetencje, sprawdzone standardy
-            <br />i odpowiedzialność za wykonaną pracę.
+            <br /> i odpowiedzialność za wykonaną pracę.
           </>
         }
         icon="HomeIcon"
         theme="cctv"
+        compactMobile
       />
 
       <FirmIntro />

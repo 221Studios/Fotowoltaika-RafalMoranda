@@ -46,3 +46,44 @@
   display: block;
   white-space: nowrap;
 }
+
+@supports (animation-timeline: view()) {
+  .singleLine h6:not(:global(.copy-slide-ready)) {
+    animation: statementCopyIn 0.9s cubic-bezier(0.22, 1, 0.36, 1) both;
+    animation-timeline: view();
+    animation-range: entry 8% cover 30%;
+  }
+}
+
+@keyframes statementCopyIn {
+  from {
+    opacity: 0;
+    transform: translateY(3rem);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 700px) {
+  .content {
+    padding-block: 3rem;
+  }
+
+  .singleLine h6 {
+    font-size: clamp(2.25rem, 11vw, 3.25rem);
+    line-height: 1.02;
+  }
+
+  .copyLine {
+    white-space: normal;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .singleLine h6:not(:global(.copy-slide-ready)) {
+    animation: none;
+  }
+}

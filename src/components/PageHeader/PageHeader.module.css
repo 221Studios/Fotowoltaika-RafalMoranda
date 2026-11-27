@@ -275,6 +275,11 @@
     min-height: 42rem;
   }
 
+  .pageHeader.cctv.compactMobile {
+    height: clamp(38rem, 72svh, 40rem);
+    min-height: 38rem;
+  }
+
   .pageHeader::after {
     width: min(55vw, 360px);
     height: 45%;

@@ -5,13 +5,36 @@
 }
 
 .studioCopyInner {
+  --copy-clearance: clamp(4rem, 5vw, 6rem);
+
   display: flex;
   flex-direction: column;
+  min-width: 0;
   padding-block: 5rem 7rem;
 }
 
 .studioCopyRow {
   width: 100%;
+}
+
+@supports (animation-timeline: view()) {
+  .studioCopyRow:not(:global(.copy-slide-ready)) {
+    animation: studioCopyRowIn 0.9s cubic-bezier(0.22, 1, 0.36, 1) both;
+    animation-timeline: view();
+    animation-range: entry 8% cover 28%;
+  }
+}
+
+@keyframes studioCopyRowIn {
+  from {
+    opacity: 0;
+    transform: translateY(clamp(2rem, 7vw, 4rem));
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
 
 .studioCopyRow + .studioCopyRow {
@@ -27,7 +50,7 @@
 .studioCopyRowLeft::before {
   position: absolute;
   top: 50%;
-  width: calc(35% - 2rem);
+  width: calc(35% - var(--copy-clearance));
   height: 2px;
   border-radius: 999px;
   background-color: var(--brand-red);
@@ -63,7 +86,7 @@
 }
 
 .studioCopyParagraph {
-  width: 65%;
+  width: calc(65% - var(--copy-clearance));
   margin: 0 0 0 auto;
   font-size: clamp(1.25rem, 2vw, 2rem);
   line-height: 1.3;
@@ -105,7 +128,75 @@
     margin-top: 4rem;
   }
 
-  .studioCopyParagraph {
-    width: 65%;
+  .studioCopyLead {
+    width: 100%;
+    font-size: clamp(2.25rem, 11vw, 3.25rem);
+    line-height: 1;
+  }
+
+  .studioCopyParagraph br {
+    display: none;
+  }
+
+  .brandAccent {
+    display: inline;
+    white-space: normal;
+  }
+}
+
+@media (max-width: 700px) {
+  .studioCopyRow + .studioCopyRow {
+    margin-top: 2.5rem;
+  }
+
+  .studioCopyRow.studioCopyFirstBodyRow {
+    margin-top: 4rem;
+  }
+
+  .studioCopyRowRight::before,
+  .studioCopyRowLeft::before {
+    top: 1.4rem;
+    width: calc(100% - 4.75rem);
+    transform: none;
+  }
+
+  .studioCopyRowRight::before {
+    right: auto;
+    left: 0;
+  }
+
+  .studioCopyRowLeft::before {
+    right: 0;
+    left: auto;
+  }
+
+  .studioCopyNumber {
+    top: 1.4rem;
+    font-size: 2.75rem;
+  }
+
+  .studioCopyRowRight .studioCopyNumber {
+    right: 0;
+    left: auto;
+    transform: translateY(-50%);
+  }
+
+  .studioCopyRowLeft .studioCopyNumber {
+    right: auto;
+    left: 0;
+    transform: translateY(-50%);
+  }
+
+  .studioCopyParagraph:not(.studioCopyLead) {
+    width: 100%;
+    padding-top: 4rem;
+    font-size: clamp(1.1rem, 5vw, 1.35rem);
+    text-align: left;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .studioCopyRow:not(:global(.copy-slide-ready)) {
+    animation: none;
   }
 }

@@ -4,8 +4,30 @@
   line-height: 1.4;
 }
 
+.headerDescription:not(:global(.copy-slide-ready)) {
+  animation: aboutHeaderCopyIn 0.85s 0.55s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes aboutHeaderCopyIn {
+  from {
+    opacity: 0;
+    transform: translateY(2rem);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
 @media (max-width: 768px) {
   .headerDescription.headerDescription {
     max-width: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .headerDescription:not(:global(.copy-slide-ready)) {
+    animation: none;
   }
 }

@@ -43,6 +43,7 @@ export default function FAQPage() {
         description={`Ceny, formalności, dotacje, gwarancja i serwis instalacji ALFA Rafał Morańda. Stan informacji: ${UPDATED_LABEL}.`}
         icon="QuestionIcon"
         theme="cctv"
+        compactMobile
       />
       <FAQ />
     </>

@@ -65,6 +65,7 @@ export default function PageHeader({
   backgroundImage,
   backgroundAlt = "",
   animateText = false,
+  compactMobile = false,
 }) {
   const sectionRef = useRef(null);
   const iconRef = useRef(null);
@@ -127,7 +128,7 @@ export default function PageHeader({
   return (
     <section
       ref={sectionRef}
-      className={`${styles.pageHeader}${theme === "cctv" ? ` ${styles.cctv}` : ""}${theme === "photovoltaics" ? ` ${styles.photovoltaics}` : ""}`}
+      className={`${styles.pageHeader}${theme === "cctv" ? ` ${styles.cctv}` : ""}${theme === "photovoltaics" ? ` ${styles.photovoltaics}` : ""}${compactMobile ? ` ${styles.compactMobile}` : ""}`}
     >
       {backgroundImage ? (
         <div className={styles.background}>
