@@ -51,6 +51,10 @@
   border: 1px solid var(--base-200);
 }
 
+.researchAreas {
+  margin-block: clamp(3rem, 7vw, 6rem);
+}
+
 .detail {
   display: flex;
   flex-direction: column;

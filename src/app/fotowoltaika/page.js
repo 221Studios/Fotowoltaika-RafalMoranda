@@ -1,5 +1,4 @@
 import PageHeader from "@/components/PageHeader";
-import ResearchAreas from "@/components/ResearchAreas";
 import ResearchOutcomes from "@/components/ResearchOutcomes";
 import PhotovoltaicsLocalService, { PHOTOVOLTAICS_FAQ } from "@/components/PhotovoltaicsLocalService/PhotovoltaicsLocalService";
 import JsonLd from "@/components/JsonLd";
@@ -104,8 +103,6 @@ export default function PhotovoltaicsPage() {
           instytucja prowadząca program lub operator właściwy dla punktu poboru.
         </p>
       </section>
-
-      <ResearchAreas />
 
       <ResearchOutcomes />
 

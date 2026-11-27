@@ -1,5 +1,6 @@
 import Link from "next/link";
 import InstallationCard from "@/components/InstallationCard/InstallationCard";
+import ResearchAreas from "@/components/ResearchAreas/ResearchAreas";
 import styles from "./PhotovoltaicsLocalService.module.css";
 import { INSTALLATIONS } from "@/data/installations";
 
@@ -130,6 +131,14 @@ export default function PhotovoltaicsLocalService() {
             </p>
           </article>
         </div>
+
+      </div>
+
+      <div className={styles.researchAreas}>
+        <ResearchAreas />
+      </div>
+
+      <div className={`container ${styles.inner}`}>
 
         <div className={styles.recentInstallations}>
           <div className={styles.installationsHeader}>
