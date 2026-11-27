@@ -33,8 +33,7 @@ const LENIS_SHARED = {
 const LENIS_MOBILE = {
   ...LENIS_SHARED,
   duration: 0.8,
-  smoothTouch: true,
-  touchMultiplier: 1.5,
+  syncTouch: false,
   lerp: 0.09,
 };
 
