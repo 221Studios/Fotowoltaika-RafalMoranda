@@ -335,6 +335,7 @@ export default function Copy({
 
   const marker = {
     "data-copy": variant === "flicker" ? "flicker" : "slide",
+    ...(animateOnScroll ? { "data-copy-scroll": "true" } : {}),
   };
 
   const onlyChild = singleChild(children);

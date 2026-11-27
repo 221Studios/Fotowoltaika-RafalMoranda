@@ -15,12 +15,12 @@
   display: contents;
 }
 
-:global([data-copy="slide"]:not(.copy-slide-ready)),
-:global([data-copy="flicker"]:not(.copy-flicker-ready)) {
+:global([data-copy="slide"]:not(.copy-slide-ready):not([data-copy-scroll="true"])),
+:global([data-copy="flicker"]:not(.copy-flicker-ready):not([data-copy-scroll="true"])) {
   visibility: hidden;
 }
 
-.wrapper:global([data-copy="slide"]:not(.copy-slide-ready)) > *,
-.wrapper:global([data-copy="flicker"]:not(.copy-flicker-ready)) > * {
+.wrapper:global([data-copy="slide"]:not(.copy-slide-ready):not([data-copy-scroll="true"])) > *,
+.wrapper:global([data-copy="flicker"]:not(.copy-flicker-ready):not([data-copy-scroll="true"])) > * {
   visibility: hidden;
 }
